@@ -3,24 +3,24 @@
  "product": "lion-dao/positions",
  "engine": "1.5.4",
  "tenant": "liondao",
- "capturedAt": "2026-12-13T14:20:48.195Z",
- "startedAt": "2026-12-13T14:20:43.184Z",
+ "capturedAt": "2026-12-13T15:20:47.032Z",
+ "startedAt": "2026-12-13T15:20:42.251Z",
  "prices": {
-  "luna_usd": 0.0274508,
+  "luna_usd": 0.02723366,
   "source": "network-and-prices",
   "captured_at": null
  },
  "validator": {
   "operator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
-  "commission_unclaimed_luna": 25723.478919485948,
-  "commission_unclaimed_usd": 706.1300751230249
+  "commission_unclaimed_luna": 25760.034761130464,
+  "commission_unclaimed_usd": 701.5400282728083
  },
  "pl_rewards": {
   "distributor": "terra1krewrx5uye0ux786w9jd2qx4wqz5pz2y5mqxw2k58p4xjhnw5lfqm450m7",
   "source": "DAODAO rewards distributor: distributions + pending_rewards (raw kept)",
   "staked_count": 2936,
   "staked_source": "nft-collections/pixel-lions summary daodao_staked_count",
-  "block_seconds": 5.77632325,
+  "block_seconds": 5.77692025,
   "distributions": [
    {
     "id": 1,
@@ -33,10 +33,10 @@
     "ends_at": "2026-12-24T17:17:54.404Z",
     "started_at": "2026-06-07T17:17:43.404Z",
     "continuous": false,
-    "price_usd": 2.01141798381e-7,
+    "price_usd": 1.99543182187e-7,
     "price_source": "network-and-prices (astroport, matched by denom)",
     "per_token_per_year": 1553984.0190735694,
-    "per_token_usd_per_year": 0.31257114025179195,
+    "per_token_usd_per_year": 0.31008691623368373,
     "raw": {
      "id": 1,
      "denom": {
@@ -244,9 +244,9 @@
    ]
   },
   "apr": {
-   "usd_per_token_per_year": 0.31257114025179195,
+   "usd_per_token_per_year": 0.31008691623368373,
    "floor_usd": 3.52,
-   "apr_pct_at_floor": 8.879861938971361,
+   "apr_pct_at_floor": 8.809287393002379,
    "floor_source": "nft-collections/pixel-lions nft-analytics listings_by_marketplace (lowest venue floor, USD at today's prices)",
    "note": "Σ over distributions of (rate per year ÷ staked count × price) ÷ floor; a distribution whose rate did not parse contributes nothing and says so on its row",
    "unpriced": [
@@ -306,7 +306,7 @@
       "amount_raw": "3000002",
       "amount_human": 3.000002,
       "luna_equivalent": 3.000002,
-      "usd_value": 0.0823524549016
+      "usd_value": 0.08170103446732
      }
     ],
     "custody": [],
@@ -326,7 +326,7 @@
      "total_pending_rewards_usd": 0,
      "total_pending_bribes_usd": 0,
      "total_pending_bribes_count": 0,
-     "total_wallet_balances_usd": 0.0823524549016,
+     "total_wallet_balances_usd": 0.08170103446732,
      "total_locked_luna_equivalent": 0,
      "total_locked_usd": 0,
      "total_potential_vp_gain_human": 0,
@@ -337,7 +337,7 @@
      "inactive_take_exposure_usd": 0,
      "custody_usd": 0,
      "total_includes_custody": true,
-     "total_portfolio_value_usd": 0.0823524549016
+     "total_portfolio_value_usd": 0.08170103446732
     }
    },
    "balances": [
@@ -349,11 +349,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "291594000000000000",
      "amount_human": 291594000000,
-     "price_usd": 2.01141798381e-7,
+     "price_usd": 1.99543182187e-7,
      "price_source": "astroport",
      "price_key": "ROAR",
      "price_match": "denom",
-     "usd_value": 58651.741557109315,
+     "usd_value": 58185.594666636076,
      "unpriced_reason": null
     },
     {
@@ -363,11 +363,11 @@
      "symbol_reason": null,
      "amount_raw": "273333",
      "amount_human": 0.00273333,
-     "price_usd": 47873,
+     "price_usd": 47943,
      "price_source": "astroport",
      "price_key": "WBTC",
      "price_match": "denom",
-     "usd_value": 130.85270709,
+     "usd_value": 131.04404019,
      "unpriced_reason": null
     },
     {
@@ -377,27 +377,12 @@
      "symbol_reason": null,
      "amount_raw": "3000002",
      "amount_human": 3.000002,
-     "price_usd": 0.0274508,
+     "price_usd": 0.02723366,
      "price_source": "astroport",
      "price_key": "LUNA",
      "price_match": "denom",
-     "usd_value": 0.0823524549016,
+     "usd_value": 0.08170103446732,
      "unpriced_reason": null
-    },
-    {
-     "kind": "cw20",
-     "denom": "terra1cl273523kmr2uwjhhznq54je69mted2u3ljffm8kp2ap4z3drdksftwqun",
-     "symbol": "DROGO",
-     "symbol_reason": null,
-     "symbol_source": "tenants.json known_cw20s",
-     "amount_raw": "110000000000000000",
-     "amount_human": 110000000000,
-     "price_usd": null,
-     "price_source": null,
-     "price_key": null,
-     "price_match": null,
-     "usd_value": null,
-     "unpriced_reason": "symbol_not_in_price_feed"
     },
     {
      "kind": "cw20",
@@ -407,6 +392,21 @@
      "symbol_source": "tenants.json known_cw20s",
      "amount_raw": "6238945134455",
      "amount_human": 6238945.134455,
+     "price_usd": null,
+     "price_source": null,
+     "price_key": null,
+     "price_match": null,
+     "usd_value": null,
+     "unpriced_reason": "symbol_not_in_price_feed"
+    },
+    {
+     "kind": "cw20",
+     "denom": "terra1cl273523kmr2uwjhhznq54je69mted2u3ljffm8kp2ap4z3drdksftwqun",
+     "symbol": "DROGO",
+     "symbol_reason": null,
+     "symbol_source": "tenants.json known_cw20s",
+     "amount_raw": "110000000000000000",
+     "amount_human": 110000000000,
      "price_usd": null,
      "price_source": null,
      "price_key": null,
@@ -481,7 +481,7 @@
     "source": "dex-data/credia markets + vproxy balances + terra1y6hfmr… portfolio{address}"
    },
    "totals": {
-    "balances_usd": 58782.67661665422,
+    "balances_usd": 58316.72040786054,
     "tla_usd": 0,
     "tla_staked_usd": 0,
     "tla_compounder_usd": 0,
@@ -492,7 +492,7 @@
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 58782.67661665422,
+    "known_usd": 58316.72040786054,
     "liabilities_usd": 0,
     "unpriced_rows": 2,
     "receipt_rows": 0
@@ -532,8 +532,8 @@
       "user_balance_human": 0.000002,
       "pool_total_shares": "43744670",
       "user_pct_of_pool": 0.000006857978354848716,
-      "estimated_position_usd": 0.0014110509952344117,
-      "pool_apr_pct": 57.18062414822873,
+      "estimated_position_usd": 0.001415678512947646,
+      "pool_apr_pct": 57.22184150807581,
       "user_pct_of_tla_bucket": 0.000006857978354848716,
       "pct_basis": "shares_over_bucket_shares",
       "usd_basis": "staked_in_tla_usd_x_bucket_pct",
@@ -553,27 +553,27 @@
       "stake_config_kind": "default",
       "source": "staking_contract",
       "amplp_shares_raw": "17369789836141876",
-      "amplp_balance_raw": "14009730898268481",
+      "amplp_balance_raw": "14009571099748740",
       "user_shares_human": 17369789836.141876,
-      "user_balance_human": 14009730898.26848,
+      "user_balance_human": 14009571099.74874,
       "pool_total_shares": "104487349697733671",
-      "user_pct_of_pool": 13.805972928437848,
-      "estimated_position_usd": 6306.908060644449,
-      "pool_apr_pct": 103.36443155945891,
+      "user_pct_of_pool": 13.805815454032839,
+      "estimated_position_usd": 6302.191846143633,
+      "pool_apr_pct": 103.36470628847086,
       "user_pct_of_tla_bucket": 16.623820860984694,
       "pct_basis": "lp_amount_over_pool_supply",
       "underlying_token_amounts": [
        {
         "symbol": "ampROAR",
-        "amount_human": 12897390601.552599,
-        "usd_value": 3133.403064261256,
-        "price_usd": 2.4294860573456265e-7
+        "amount_human": 12897243490.666485,
+        "usd_value": 3145.9367543112353,
+        "price_usd": 2.439231884385137e-7
        },
        {
         "symbol": "ROAR",
-        "amount_human": 15817557427.495773,
-        "usd_value": 3168.860137925237,
-        "price_usd": 2.00338146547e-7
+        "amount_human": 15817377008.45124,
+        "usd_value": 3181.5356571501643,
+        "price_usd": 2.01141798381e-7
        }
       ],
       "status": "active",
@@ -591,26 +591,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "6537689470",
-      "user_lp_raw": "33709415936",
+      "user_lp_raw": "33709031438",
       "user_amplp_human": 6537.68947,
-      "user_lp_human": 33709.415936,
-      "compounder_total_lp": "35364693452",
+      "user_lp_human": 33709.031438,
+      "compounder_total_lp": "35364290073",
       "compounder_total_amplp": "6858718182",
-      "user_pct_of_pool": 74.07139107630346,
-      "estimated_position_usd": 11580.395352260359,
-      "pool_apr_pct": 159.7241533761909,
+      "user_pct_of_pool": 74.07054619955507,
+      "estimated_position_usd": 11623.594532911378,
+      "pool_apr_pct": 160.03190333629968,
       "underlying_token_amounts": [
        {
         "symbol": "USDt",
-        "amount_human": 5756.376140465726,
-        "usd_value": 5753.716694688831,
-        "price_usd": 0.999538
+        "amount_human": 5766.0874731776075,
+        "usd_value": 5764.253857361136,
+        "price_usd": 0.999682
        },
        {
         "symbol": "LUNA",
-        "amount_human": 213806.8920341345,
-        "usd_value": 5845.831071516173,
-        "price_usd": 0.02734164
+        "amount_human": 213448.3330401936,
+        "usd_value": 5859.327500619746,
+        "price_usd": 0.0274508
        }
       ],
       "status": "active",
@@ -631,23 +631,23 @@
       "user_lp_raw": "4",
       "user_amplp_human": 0.000001,
       "user_lp_human": 0.000004,
-      "compounder_total_lp": "29329492640",
+      "compounder_total_lp": "29329157901",
       "compounder_total_amplp": "7247714264",
       "user_pct_of_pool": 1.1755376280866824e-8,
-      "estimated_position_usd": 0.0000014338620218587308,
+      "estimated_position_usd": 0.000001437729540655136,
       "pool_apr_pct": null,
       "underlying_token_amounts": [
        {
         "symbol": "LUNA",
         "amount_human": 0.000026264632016637896,
-        "usd_value": 7.181181133313874e-7,
-        "price_usd": 0.02734164
+        "usd_value": 7.209851605623236e-7,
+        "price_usd": 0.0274508
        },
        {
         "symbol": "USDC.n",
         "amount_human": 7.168379961618818e-7,
-        "usd_value": 7.166946285626494e-7,
-        "price_usd": 0.9998
+        "usd_value": 7.167412230324e-7,
+        "price_usd": 0.999865
        }
       ],
       "status": "active",
@@ -668,23 +668,23 @@
       "user_lp_raw": "1",
       "user_amplp_human": 0.000001,
       "user_lp_human": 0.000001,
-      "compounder_total_lp": "75138302",
+      "compounder_total_lp": "75137443",
       "compounder_total_amplp": "56030702",
       "user_pct_of_pool": 2.0117529136604738e-10,
-      "estimated_position_usd": 1.0589302034939995e-7,
+      "estimated_position_usd": 1.0578360110842596e-7,
       "pool_apr_pct": null,
       "underlying_token_amounts": [
        {
         "symbol": "ampLUNA",
         "amount_human": 7.736791245959337e-7,
-        "usd_value": 5.33433771475903e-8,
-        "price_usd": 0.0689476754015429
+        "usd_value": 5.3556347658848254e-8,
+        "price_usd": 0.06922294521881912
        },
        {
         "symbol": "LUNA",
         "amount_human": 0.000001917962164128015,
-        "usd_value": 5.2440231025209106e-8,
-        "price_usd": 0.02734164
+        "usd_value": 5.264959577504532e-8,
+        "price_usd": 0.0274508
        }
       ],
       "status": "inactive",
@@ -702,26 +702,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "22216066931",
-      "user_lp_raw": "51335340922",
+      "user_lp_raw": "51334755378",
       "user_amplp_human": 22216.066931,
-      "user_lp_human": 51335.340922,
-      "compounder_total_lp": "561210987062",
+      "user_lp_human": 51334.755378,
+      "compounder_total_lp": "561204585748",
       "compounder_total_amplp": "242871686969",
-      "user_pct_of_pool": 0.8316321495447171,
-      "estimated_position_usd": 4265.615937766258,
-      "pool_apr_pct": 61.891679902785846,
+      "user_pct_of_pool": 0.831622663736176,
+      "estimated_position_usd": 4279.280740787241,
+      "pool_apr_pct": 61.893018094880844,
       "underlying_token_amounts": [
        {
         "symbol": "LUNA",
-        "amount_human": 97268.08395885729,
-        "usd_value": 2659.4689350928506,
-        "price_usd": 0.02734164
+        "amount_human": 97267.03270785403,
+        "usd_value": 2670.0578614567594,
+        "price_usd": 0.0274508
        },
        {
         "symbol": "ampLUNA",
-        "amount_human": 23760.931942659594,
-        "usd_value": 1638.2610228206458,
-        "price_usd": 0.0689476754015429
+        "amount_human": 23760.637356483636,
+        "usd_value": 1644.781298092094,
+        "price_usd": 0.06922294521881912
        }
       ],
       "status": "active",
@@ -739,26 +739,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "8132673667276",
-      "user_lp_raw": "31689794975103",
+      "user_lp_raw": "31689433513319",
       "user_amplp_human": 8132673.667276,
-      "user_lp_human": 31689794.975103,
-      "compounder_total_lp": "43852195544769",
+      "user_lp_human": 31689433.513319,
+      "compounder_total_lp": "43851695355580",
       "compounder_total_amplp": "11253957188406",
-      "user_pct_of_pool": 15.57386273858409,
-      "estimated_position_usd": 4812.074404418667,
-      "pool_apr_pct": 109.00697239473483,
+      "user_pct_of_pool": 15.573685099182711,
+      "estimated_position_usd": 4839.0087129627545,
+      "pool_apr_pct": 109.00830567062461,
       "underlying_token_amounts": [
        {
         "symbol": "ROAR",
-        "amount_human": 11908115799.865738,
-        "usd_value": 2385.6498482121483,
-        "price_usd": 2.00338146547e-7
+        "amount_human": 11907979972.897326,
+        "usd_value": 2395.1925068334995,
+        "price_usd": 2.01141798381e-7
        },
        {
         "symbol": "LUNA",
-        "amount_human": 89026.52349779551,
-        "usd_value": 2434.131155928266,
-        "price_usd": 0.02734164
+        "amount_human": 89025.50803884312,
+        "usd_value": 2443.8214160726748,
+        "price_usd": 0.0274508
        }
       ],
       "status": "active",
@@ -776,26 +776,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "5004803605",
-      "user_lp_raw": "20306625605",
+      "user_lp_raw": "20306393983",
       "user_amplp_human": 5004.803605,
-      "user_lp_human": 20306.625605,
-      "compounder_total_lp": "21212104810",
+      "user_lp_human": 20306.393983,
+      "compounder_total_lp": "21211862860",
       "compounder_total_amplp": "5227969466",
-      "user_pct_of_pool": 46.15167517392182,
-      "estimated_position_usd": 7571.597677358441,
-      "pool_apr_pct": 90.49882462427405,
+      "user_pct_of_pool": 46.151148757395745,
+      "estimated_position_usd": 7760.777175043669,
+      "pool_apr_pct": 90.61937499915831,
       "underlying_token_amounts": [
        {
         "symbol": "ATOM",
-        "amount_human": 3939.814774214051,
-        "usd_value": 3860.7702703989944,
-        "price_usd": 0.979937
+        "amount_human": 3939.7698357887607,
+        "usd_value": 3865.970067224766,
+        "price_usd": 0.981268
        },
        {
         "symbol": "LUNA",
-        "amount_human": 141884.79878269663,
-        "usd_value": 3879.3630897889293,
-        "price_usd": 0.02734164
+        "amount_human": 141883.18041234286,
+        "usd_value": 3894.8068088631417,
+        "price_usd": 0.0274508
        }
       ],
       "status": "active",
@@ -813,26 +813,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "396473019304745",
-      "user_lp_raw": "1068236887172400",
+      "user_lp_raw": "1068224702593371",
       "user_amplp_human": 396473019.304745,
-      "user_lp_human": 1068236887.1724,
-      "compounder_total_lp": "1433599177728970",
+      "user_lp_human": 1068224702.593371,
+      "compounder_total_lp": "1433582825735619",
       "compounder_total_amplp": "532076172703138",
-      "user_pct_of_pool": 21.704736888825334,
-      "estimated_position_usd": 824.441407879897,
-      "pool_apr_pct": 106.9709273298837,
+      "user_pct_of_pool": 21.704489319128854,
+      "estimated_position_usd": 825.9968977734272,
+      "pool_apr_pct": 107.2035737229887,
       "underlying_token_amounts": [
        {
         "symbol": "LUNA",
-        "amount_human": 15147.008150913181,
-        "usd_value": 414.14404393933387,
-        "price_usd": 0.02734164
+        "amount_human": 15142.965162324394,
+        "usd_value": 415.6865080779345,
+        "price_usd": 0.0274508
        },
        {
         "symbol": "INJ",
-        "amount_human": 84.7540148411032,
-        "usd_value": 410.4144980907597,
-        "price_usd": 4.842419546262259
+        "amount_human": 84.77475260477911,
+        "usd_value": 410.3759218620278,
+        "price_usd": 4.840779940405195
        }
       ],
       "status": "at_risk",
@@ -853,23 +853,23 @@
       "user_lp_raw": "3",
       "user_amplp_human": 0.000001,
       "user_lp_human": 0.000003,
-      "compounder_total_lp": "17229437",
+      "compounder_total_lp": "17229236",
       "compounder_total_amplp": "5252605",
       "user_pct_of_pool": 0.000010861594145311112,
-      "estimated_position_usd": 0.000024202890233996752,
+      "estimated_position_usd": 0.000024203976393411285,
       "pool_apr_pct": null,
       "underlying_token_amounts": [
        {
         "symbol": "WBTC",
         "amount_human": 2.565845246540989e-10,
-        "usd_value": 0.000012242417424821021,
-        "price_usd": 47713
+        "usd_value": 0.000012283470948765678,
+        "price_usd": 47873
        },
        {
         "symbol": "LUNA",
         "amount_human": 0.0004374711413779489,
-        "usd_value": 0.000011961178457944983,
-        "price_usd": 0.02734164
+        "usd_value": 0.0000120089328077378,
+        "price_usd": 0.0274508
        }
       ],
       "status": "active",
@@ -887,14 +887,14 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "9383867491",
-      "user_lp_raw": "9274182613",
+      "user_lp_raw": "9274076829",
       "user_amplp_human": 9383.867491,
-      "user_lp_human": 9274.182613,
-      "compounder_total_lp": "9958577327",
+      "user_lp_human": 9274.076829,
+      "compounder_total_lp": "9958463737",
       "compounder_total_amplp": "10076356476",
       "user_pct_of_pool": null,
-      "estimated_position_usd": 9294.217109923866,
-      "pool_apr_pct": 58.75652540366967,
+      "estimated_position_usd": 9294.738711545093,
+      "pool_apr_pct": 58.98839925622434,
       "price_source": "pool row: staked_in_tla_usd ÷ amp_lp.underlying_lp_amount (decimals-free)",
       "underlying_token_amounts": [],
       "status": "active",
@@ -912,14 +912,14 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "3854136",
-      "user_lp_raw": "4374629",
+      "user_lp_raw": "4374579",
       "user_amplp_human": 3.854136,
-      "user_lp_human": 4.374629,
-      "compounder_total_lp": "7384546",
+      "user_lp_human": 4.374579,
+      "compounder_total_lp": "7384461",
       "compounder_total_amplp": "6505932",
       "user_pct_of_pool": null,
-      "estimated_position_usd": 2195.769875028923,
-      "pool_apr_pct": 57.18062414822873,
+      "estimated_position_usd": 2202.9708369059845,
+      "pool_apr_pct": 57.22184150807581,
       "price_source": "pool row: staked_in_tla_usd ÷ amp_lp.underlying_lp_amount (decimals-free)",
       "underlying_token_amounts": [],
       "status": "active",
@@ -937,26 +937,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "6171873352",
-      "user_lp_raw": "6896206573",
+      "user_lp_raw": "6896127914",
       "user_amplp_human": 6171.873352,
-      "user_lp_human": 6896.206573,
-      "compounder_total_lp": "8052488131",
+      "user_lp_human": 6896.127914,
+      "compounder_total_lp": "8052396283",
       "compounder_total_amplp": "7206706525",
-      "user_pct_of_pool": 19.92362506768391,
-      "estimated_position_usd": 14755.775426752854,
-      "pool_apr_pct": 140.8335030366881,
+      "user_pct_of_pool": 19.923397816309173,
+      "estimated_position_usd": 13807.432695045483,
+      "pool_apr_pct": 141.38284320707274,
       "underlying_token_amounts": [
        {
         "symbol": "USDC.inj",
-        "amount_human": 5255.678176111588,
-        "usd_value": 5254.627040476365,
-        "price_usd": 0.9998
+        "amount_human": 5258.235426492273,
+        "usd_value": 5257.5255647096965,
+        "price_usd": 0.999865
        },
        {
         "symbol": "USDt",
-        "amount_human": 8555.351186954764,
-        "usd_value": 8551.398614706392,
-        "price_usd": 0.999538
+        "amount_human": 8552.623362984317,
+        "usd_value": 8549.903628754888,
+        "price_usd": 0.999682
        }
       ],
       "status": "active",
@@ -974,26 +974,26 @@
       "stake_config_kind": "compounder",
       "source": "asset_compounder",
       "user_amplp_raw": "2737228388227282",
-      "user_lp_raw": "10053133613559111",
+      "user_lp_raw": "10053018944984684",
       "user_amplp_human": 2737228388.227282,
-      "user_lp_human": 10053133613.559113,
-      "compounder_total_lp": "24632533869343765",
+      "user_lp_human": 10053018944.984684,
+      "compounder_total_lp": "24632252904457402",
       "compounder_total_amplp": "6706851174264592",
-      "user_pct_of_pool": 9.906920519930877,
-      "estimated_position_usd": 4525.725003749215,
-      "pool_apr_pct": 103.36443155945891,
+      "user_pct_of_pool": 9.906807519099829,
+      "estimated_position_usd": 4522.3407321403465,
+      "pool_apr_pct": 103.36470628847086,
       "underlying_token_amounts": [
        {
         "symbol": "ampROAR",
-        "amount_human": 9254938008.816065,
-        "usd_value": 2248.4742854016727,
-        "price_usd": 2.4294860573456265e-7
+        "amount_human": 9254832444.661776,
+        "usd_value": 2257.4682383661047,
+        "price_usd": 2.439231884385137e-7
        },
        {
         "symbol": "ROAR",
-        "amount_human": 11350397763.772377,
-        "usd_value": 2273.917650565372,
-        "price_usd": 2.00338146547e-7
+        "amount_human": 11350268298.276268,
+        "usd_value": 2283.013377622141,
+        "price_usd": 2.01141798381e-7
        }
       ],
       "status": "active",
@@ -1009,8 +1009,8 @@
       "reward_symbol": "zluna",
       "amount_raw": "72",
       "amount_human": 0.000072,
-      "luna_equivalent": 0.00010634010277348173,
-      "usd_value": 0.000002919120893214292
+      "luna_equivalent": 0.00010634010277366421,
+      "usd_value": 0.000002896030203303028
      },
      {
       "bucket": "single",
@@ -1019,8 +1019,8 @@
       "reward_symbol": "zluna",
       "amount_raw": "2209",
       "amount_human": 0.002209,
-      "luna_equivalent": 0.0032625734309252932,
-      "usd_value": 0.00008956025073764404
+      "luna_equivalent": 0.0032625734309308925,
+      "usd_value": 0.00008885181554300541
      },
      {
       "bucket": "single",
@@ -1029,8 +1029,8 @@
       "reward_symbol": "zluna",
       "amount_raw": "7295401433",
       "amount_human": 7295.401433,
-      "luna_equivalent": 10774.91302998647,
-      "usd_value": 295.7799826035526
+      "luna_equivalent": 10774.91303000496,
+      "usd_value": 293.44031798872487
      }
     ],
     "voting": {
@@ -1092,7 +1092,7 @@
      "amount_human": 43.422892,
      "asset_symbol": "ampLUNA",
      "luna_equivalent": 109.49992255812941,
-     "usd_value": 3.005860474158699,
+     "usd_value": 2.9820836609744266,
      "_raw": {
       "rebase": "43422892"
      }
@@ -1206,8 +1206,8 @@
       "asset_symbol": "ROAR",
       "amount_raw": "45679682043896",
       "amount_human": 45679682.043896,
-      "price_usd": 2.01141798381e-7,
-      "usd_value": 9.188093395781515
+      "price_usd": 1.99543182187e-7,
+      "usd_value": 9.115069116329371
      },
      {
       "gauge": "single",
@@ -1219,8 +1219,8 @@
       "asset_symbol": "ROAR",
       "amount_raw": "34391590986630",
       "amount_human": 34391590.98663,
-      "price_usd": 2.01141798381e-7,
-      "usd_value": 6.917586460234548
+      "price_usd": 1.99543182187e-7,
+      "usd_value": 6.862607505945897
      }
     ],
     "pending_bribes_meta": {
@@ -1234,7 +1234,7 @@
       "amount_raw": "67478385480",
       "amount_human": 67478.38548,
       "luna_equivalent": 67478.38548,
-      "usd_value": 1852.335664134384
+      "usd_value": 1837.6834075112567
      }
     ],
     "custody": [],
@@ -1248,24 +1248,24 @@
      "inactive_lp_position_count": 1,
      "amplified_lp_position_count": 12,
      "non_amplified_lp_position_count": 2,
-     "amplified_lp_usd": 59825.61222088112,
-     "non_amplified_lp_usd": 6306.909471695444,
-     "total_lp_position_usd": 66132.52169257657,
-     "total_pending_rewards_usd": 295.7800750829242,
-     "total_pending_bribes_usd": 16.105679856016064,
+     "amplified_lp_usd": 59156.141060862865,
+     "non_amplified_lp_usd": 6302.193261822145,
+     "total_lp_position_usd": 65458.33432268501,
+     "total_pending_rewards_usd": 293.44040973657064,
+     "total_pending_bribes_usd": 15.977676622275268,
      "total_pending_bribes_count": 2,
-     "total_wallet_balances_usd": 1852.335664134384,
+     "total_wallet_balances_usd": 1837.6834075112567,
      "total_locked_luna_equivalent": 126759.43625957462,
-     "total_locked_usd": 3479.647932874331,
+     "total_locked_usd": 3452.123388884927,
      "total_potential_vp_gain_human": 14304.141155746216,
      "current_vp_human": 1253290.22144,
      "potential_vp_human": 1267594.3625957463,
      "vp_gap_human": 14304.141155746216,
-     "inactive_lp_usd": 1.0589302034939995e-7,
-     "inactive_take_exposure_usd": 1.0589302034939997e-8,
+     "inactive_lp_usd": 1.0578360110842596e-7,
+     "inactive_take_exposure_usd": 1.0578360110842597e-8,
      "custody_usd": 0,
      "total_includes_custody": true,
-     "total_portfolio_value_usd": 71776.39104452422
+     "total_portfolio_value_usd": 71057.55920544005
     }
    },
    "balances": [
@@ -1277,11 +1277,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "20872168886254192",
      "amount_human": 20872168886.254192,
-     "price_usd": 2.01141798381e-7,
+     "price_usd": 1.99543182187e-7,
      "price_source": "astroport",
      "price_key": "ROAR",
      "price_match": "denom",
-     "usd_value": 4198.265585893122,
+     "usd_value": 4164.898998707653,
      "unpriced_reason": null
     },
     {
@@ -1291,11 +1291,11 @@
      "symbol_reason": null,
      "amount_raw": "3404310774",
      "amount_human": 3404.310774,
-     "price_usd": 0.999865,
+     "price_usd": 0.999839,
      "price_source": "astroport",
      "price_key": "USDC.inj",
      "price_match": "denom",
-     "usd_value": 3403.85119204551,
+     "usd_value": 3403.7626799653863,
      "unpriced_reason": null
     },
     {
@@ -1305,11 +1305,11 @@
      "symbol_reason": null,
      "amount_raw": "67478385480",
      "amount_human": 67478.38548,
-     "price_usd": 0.0274508,
+     "price_usd": 0.02723366,
      "price_source": "astroport",
      "price_key": "LUNA",
      "price_match": "denom",
-     "usd_value": 1852.335664134384,
+     "usd_value": 1837.6834075112567,
      "unpriced_reason": null
     },
     {
@@ -1320,11 +1320,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "16027518547",
      "amount_human": 16027.518547,
-     "price_usd": 0.06922294521881912,
+     "price_usd": 0.06867538120156591,
      "price_source": "calculated-eris",
      "price_key": "ampLUNA",
      "price_match": "denom",
-     "usd_value": 1109.4720383725885,
+     "usd_value": 1100.6959459303928,
      "unpriced_reason": null
     },
     {
@@ -1335,11 +1335,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "15960185608",
      "amount_human": 15960.185608,
-     "price_usd": 0.048583893957565,
+     "price_usd": 0.04819958797253194,
      "price_source": "calculated-eris",
      "price_key": "bLUNA",
      "price_match": "catalog_symbol",
-     "usd_value": 775.407965122127,
+     "usd_value": 769.2743702707342,
      "unpriced_reason": null
     },
     {
@@ -1349,11 +1349,11 @@
      "symbol_reason": null,
      "amount_raw": "1617168633862894",
      "amount_human": 1617168633.862894,
-     "price_usd": 2.439231884385137e-7,
+     "price_usd": 2.419845582668211e-7,
      "price_source": "calculated-eris",
      "price_key": "ampROAR",
      "price_match": "catalog_symbol",
-     "usd_value": 394.4649294145925,
+     "usd_value": 391.329837508271,
      "unpriced_reason": null
     },
     {
@@ -1364,11 +1364,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "440498767646",
      "amount_human": 440498.767646,
-     "price_usd": 0.000318271080050025,
+     "price_usd": 0.000315839795739266,
      "price_source": "astroport",
      "price_key": "CAPA",
      "price_match": "denom",
-     "usd_value": 140.19801853939742,
+     "usd_value": 139.12704079671104,
      "unpriced_reason": null
     },
     {
@@ -1379,11 +1379,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "16220259",
      "amount_human": 16.220259,
-     "price_usd": 1.002011453917933,
+     "price_usd": 0.9988851096518075,
      "price_source": "astroport",
      "price_key": "SOLID",
      "price_match": "denom",
-     "usd_value": 16.252885303515438,
+     "usd_value": 16.202175189795717,
      "unpriced_reason": null
     },
     {
@@ -1393,11 +1393,11 @@
      "symbol_reason": null,
      "amount_raw": "15881794628488",
      "amount_human": 158817.94628488,
-     "price_usd": 0.000063412076637277,
+     "price_usd": 0.000063676303343143,
      "price_source": "coingecko",
      "price_key": "SWTH",
      "price_match": "catalog_symbol",
-     "usd_value": 10.070975781191752,
+     "usd_value": 10.112939723971008,
      "unpriced_reason": null
     },
     {
@@ -1407,11 +1407,11 @@
      "symbol_reason": null,
      "amount_raw": "387962974492",
      "amount_human": 3.87962974492e-7,
-     "price_usd": 4.840779940405195,
+     "price_usd": 4.85355219414656,
      "price_source": "coingecko",
      "price_key": "INJ",
      "price_match": "catalog_symbol",
-     "usd_value": 0.000001878043384540806,
+     "usd_value": 0.0000018829985460932725,
      "unpriced_reason": null
     },
     {
@@ -1828,10 +1828,10 @@
       "amount_raw": "3051717704",
       "vamount_raw": "3036579062",
       "amount_human": 3051.717704,
-      "usd_value": 258.4403203790058,
+      "usd_value": 257.79241751739204,
       "collateral": true,
-      "lt_value_usd": 186.07703067288418,
-      "ltv_value_usd": 180.90822426530406,
+      "lt_value_usd": 185.61054061252227,
+      "ltv_value_usd": 180.45469226217443,
       "price_source": "credia portfolio contract (its oracle)"
      },
      {
@@ -1840,22 +1840,22 @@
       "amount_raw": "33989039469",
       "vamount_raw": "33876160786",
       "amount_human": 33989.039469,
-      "usd_value": 2308.555090836559,
+      "usd_value": 2303.144304266506,
       "collateral": true,
-      "lt_value_usd": 1662.1596654023224,
-      "ltv_value_usd": 1615.9885635855912,
+      "lt_value_usd": 1658.2638990718842,
+      "ltv_value_usd": 1612.2010129865541,
       "price_source": "credia portfolio contract (its oracle)"
      },
      {
       "market": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp",
       "symbol": null,
-      "amount_raw": "5340352605",
+      "amount_raw": "5340340425",
       "vamount_raw": "5459359045",
-      "amount_human": 5340.352605,
-      "usd_value": 1026.5239555440721,
+      "amount_human": 5340.340425,
+      "usd_value": 1023.6887426072714,
       "collateral": true,
-      "lt_value_usd": 482.4662591057139,
-      "ltv_value_usd": 461.93577999483244,
+      "lt_value_usd": 481.13370902541755,
+      "ltv_value_usd": 460.6599341732721,
       "price_source": "credia portfolio contract (its oracle)"
      }
     ],
@@ -1867,11 +1867,11 @@
       "vamount_raw": "33876160786",
       "supply_index": 1.0033320978828222,
       "amount_human": 33989.03946963317,
-      "price_usd": 0.06922294521881912,
+      "price_usd": 0.06867538120156591,
       "price_source": "calculated-eris",
       "price_key": "ampLUNA",
-      "credia_oracle_price_usd": 0.0682957164,
-      "usd_value": 2352.821417246698,
+      "credia_oracle_price_usd": 0.067786237,
+      "usd_value": 2334.2102422521275,
       "unpriced_reason": null,
       "basis": "receipt balance × market supply_index (real = vamount × index), priced by our feed"
      },
@@ -1880,12 +1880,12 @@
       "symbol": null,
       "vproxy": "terra1trnjmu44me88x4t9uefkxqw4u7u6rpz2v3rjcdests8u9e6gdz8qghvzmd",
       "vamount_raw": "5459359045",
-      "supply_index": 0.9782020873912811,
-      "amount_human": 5340.356413637472,
+      "supply_index": 0.9781998582371012,
+      "amount_human": 5340.344243884437,
       "price_usd": null,
       "price_source": null,
       "price_key": null,
-      "credia_oracle_price_usd": 0.1932229081,
+      "credia_oracle_price_usd": 0.1917755427,
       "usd_value": null,
       "unpriced_reason": "not_in_token_catalog",
       "basis": "receipt balance × market supply_index (real = vamount × index), priced by our feed"
@@ -1895,35 +1895,35 @@
       "symbol": "arbLUNA",
       "vproxy": "terra1p7qrurq00dk7tztfctmslx6cwrl6s7efv73xmaj5gpwe83sm5sesxeged7",
       "vamount_raw": "3036579062",
-      "supply_index": 1.0049854268681597,
-      "amount_human": 3051.717704842986,
-      "price_usd": 0.08787923168969335,
+      "supply_index": 1.0049854268686478,
+      "amount_human": 3051.7177048444682,
+      "price_usd": 0.08718409361105448,
       "price_source": "calculated-eris",
       "price_key": "arbLUNA",
-      "credia_oracle_price_usd": 0.0851451227,
-      "usd_value": 268.182607235436,
+      "credia_oracle_price_usd": 0.0845075079,
+      "usd_value": 266.06124205367246,
       "unpriced_reason": null,
       "basis": "receipt balance × market supply_index (real = vamount × index), priced by our feed"
      }
     ],
-    "receipts_usd": 2621.004024482134,
+    "receipts_usd": 2600.2714843058,
     "debt": [],
     "health": {
      "lt_health_factor": 100,
      "ltv_health_factor": 100,
-     "total_supplied_usd": 3593.519366759637,
-     "total_collateral_usd": 3593.519366759637,
-     "total_lt_usd": 2330.7029551809205,
-     "total_ltv_usd": 2258.8325678457277,
+     "total_supplied_usd": 3584.6254643911693,
+     "total_collateral_usd": 3584.6254643911693,
+     "total_lt_usd": 2325.008148709824,
+     "total_ltv_usd": 2253.3156394220005,
      "total_borrowed_usd": 0,
      "max_liquidation_usd": null,
      "unhealthy_prices": [],
      "emode": null,
      "note": "Credia's own view: a health factor under 1 is liquidatable; lt = liquidation threshold, ltv = borrow limit; values in USD at Credia's oracle"
     },
-    "collateral_usd": 3593.519366759637,
+    "collateral_usd": 3584.6254643911693,
     "debt_usd": 0,
-    "net_usd": 3593.519366759637,
+    "net_usd": 3584.6254643911693,
     "debt_error": null,
     "portfolio_raw": {
      "address": "terra1ksk66lcvzwaanc47nvn3athj4yzcpay8z8ru04",
@@ -1934,10 +1934,10 @@
        },
        "vamount": "3036579062",
        "amount": "3051717704",
-       "value": "258.4403203790057888",
+       "value": "257.7924175173920384",
        "collateral": true,
-       "lt_value": "186.077030672884167936",
-       "ltv_value": "180.90822426530405216"
+       "lt_value": "185.610540612522267648",
+       "ltv_value": "180.45469226217442688"
       },
       {
        "info": {
@@ -1945,28 +1945,28 @@
        },
        "vamount": "33876160786",
        "amount": "33989039469",
-       "value": "2308.5550908365588874",
+       "value": "2303.1443042665058925",
        "collateral": true,
-       "lt_value": "1662.159665402322398928",
-       "ltv_value": "1615.98856358559122118"
+       "lt_value": "1658.2638990718842426",
+       "ltv_value": "1612.20101298655412475"
       },
       {
        "info": {
         "native": "factory/terra1zly98gvcec54m3caxlqexce7rus6rzgplz7eketsdz7nh750h2rqvu8uzx/32/project/amplp"
        },
        "vamount": "5459359045",
-       "amount": "5340352605",
-       "value": "1026.52395554407209",
+       "amount": "5340340425",
+       "value": "1023.6887426072713875",
        "collateral": true,
-       "lt_value": "482.4662591057138823",
-       "ltv_value": "461.9357799948324405"
+       "lt_value": "481.133709025417552125",
+       "ltv_value": "460.659934173272124375"
       }
      ],
      "borrowed": [],
-     "total_supplied_value": "3593.5193667596367662",
-     "total_collateral_value": "3593.5193667596367662",
-     "total_lt_value": "2330.702955180920449164",
-     "total_ltv_value": "2258.83256784572771384",
+     "total_supplied_value": "3584.6254643911693184",
+     "total_collateral_value": "3584.6254643911693184",
+     "total_lt_value": "2325.008148709824062373",
+     "total_ltv_value": "2253.315639422000676005",
      "total_borrowed_value": "0",
      "lt_health_factor": "100",
      "ltv_health_factor": "100",
@@ -1978,18 +1978,18 @@
     "source": "dex-data/credia markets + vproxy balances + terra1y6hfmr… portfolio{address}"
    },
    "totals": {
-    "balances_usd": 11900.31925648447,
-    "tla_usd": 69612.1696254509,
-    "tla_staked_usd": 6306.909471695444,
-    "tla_compounder_usd": 59825.61222088112,
-    "tla_locked_usd": 3479.647932874331,
-    "tla_pending_usd": 314.891615413099,
+    "balances_usd": 11833.087397487168,
+    "tla_usd": 68910.45771156994,
+    "tla_staked_usd": 6302.193261822145,
+    "tla_compounder_usd": 59156.141060862865,
+    "tla_locked_usd": 3452.123388884927,
+    "tla_pending_usd": 312.40017001982034,
     "delegations_usd": 0,
     "votion_usd": null,
-    "credia_collateral_usd": 3593.519366759637,
+    "credia_collateral_usd": 3584.6254643911693,
     "credia_debt_usd": 0,
-    "credia_net_usd": 3593.519366759637,
-    "known_usd": 85106.008248695,
+    "credia_net_usd": 3584.6254643911693,
+    "known_usd": 84328.17057344827,
     "liabilities_usd": 0,
     "unpriced_rows": 15,
     "receipt_rows": 12
@@ -2046,7 +2046,7 @@
       "amount_raw": "944950",
       "amount_human": 0.94495,
       "luna_equivalent": 0.94495,
-      "usd_value": 0.02593963346
+      "usd_value": 0.025734447017
      }
     ],
     "custody": [],
@@ -2066,7 +2066,7 @@
      "total_pending_rewards_usd": 0,
      "total_pending_bribes_usd": 0,
      "total_pending_bribes_count": 0,
-     "total_wallet_balances_usd": 0.02593963346,
+     "total_wallet_balances_usd": 0.025734447017,
      "total_locked_luna_equivalent": 0,
      "total_locked_usd": 0,
      "total_potential_vp_gain_human": 0,
@@ -2077,7 +2077,7 @@
      "inactive_take_exposure_usd": 0,
      "custody_usd": 0,
      "total_includes_custody": true,
-     "total_portfolio_value_usd": 0.02593963346
+     "total_portfolio_value_usd": 0.025734447017
     }
    },
    "balances": [
@@ -2089,11 +2089,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "917256030517040",
      "amount_human": 917256030.51704,
-     "price_usd": 2.01141798381e-7,
+     "price_usd": 1.99543182187e-7,
      "price_source": "astroport",
      "price_key": "ROAR",
      "price_match": "denom",
-     "usd_value": 184.49852755401486,
+     "usd_value": 183.03218720958614,
      "unpriced_reason": null
     },
     {
@@ -2103,11 +2103,11 @@
      "symbol_reason": null,
      "amount_raw": "426647993487529",
      "amount_human": 426647993.487529,
-     "price_usd": 2.439231884385137e-7,
+     "price_usd": 2.419845582668211e-7,
      "price_source": "calculated-eris",
      "price_key": "ampROAR",
      "price_match": "catalog_symbol",
-     "usd_value": 104.0693389123723,
+     "usd_value": 103.24222623950527,
      "unpriced_reason": null
     },
     {
@@ -2118,11 +2118,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "121798700",
      "amount_human": 121.7987,
-     "price_usd": 0.048583893957565,
+     "price_usd": 0.04819958797253194,
      "price_source": "calculated-eris",
      "price_key": "bLUNA",
      "price_match": "catalog_symbol",
-     "usd_value": 5.917455124969273,
+     "usd_value": 5.870647155590026,
      "unpriced_reason": null
     },
     {
@@ -2132,11 +2132,11 @@
      "symbol_reason": null,
      "amount_raw": "98",
      "amount_human": 9.8e-7,
-     "price_usd": 47873,
+     "price_usd": 47943,
      "price_source": "astroport",
      "price_key": "WBTC",
      "price_match": "denom",
-     "usd_value": 0.04691554,
+     "usd_value": 0.046984139999999994,
      "unpriced_reason": null
     },
     {
@@ -2146,11 +2146,11 @@
      "symbol_reason": null,
      "amount_raw": "944950",
      "amount_human": 0.94495,
-     "price_usd": 0.0274508,
+     "price_usd": 0.02723366,
      "price_source": "astroport",
      "price_key": "LUNA",
      "price_match": "denom",
-     "usd_value": 0.02593963346,
+     "usd_value": 0.025734447017,
      "unpriced_reason": null
     }
    ],
@@ -2220,7 +2220,7 @@
     "source": "dex-data/credia markets + vproxy balances + terra1y6hfmr… portfolio{address}"
    },
    "totals": {
-    "balances_usd": 294.5581767648164,
+    "balances_usd": 292.2177791916984,
     "tla_usd": 0,
     "tla_staked_usd": 0,
     "tla_compounder_usd": 0,
@@ -2231,7 +2231,7 @@
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 294.5581767648164,
+    "known_usd": 292.2177791916984,
     "liabilities_usd": 0,
     "unpriced_rows": 0,
     "receipt_rows": 0
@@ -2369,7 +2369,7 @@
      "amount_human": 164.260415,
      "asset_symbol": "ampLUNA",
      "luna_equivalent": 414.21706140314654,
-     "usd_value": 11.370589709165495,
+     "usd_value": 11.280646616452415,
      "_raw": {
       "rebase": "164260415"
      }
@@ -2464,8 +2464,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "1425561",
       "amount_human": 1.425561,
-      "price_usd": 0.0274508,
-      "usd_value": 0.0391327898988
+      "price_usd": 0.02723366,
+      "usd_value": 0.03882324358326
      },
      {
       "gauge": "stable",
@@ -2542,8 +2542,8 @@
       "asset_symbol": "ROAR",
       "amount_raw": "331785516500084",
       "amount_human": 331785516.500084,
-      "price_usd": 2.01141798381e-7,
-      "usd_value": 66.73593546559584
+      "price_usd": 1.99543182187e-7,
+      "usd_value": 66.20553776598415
      },
      {
       "gauge": "project",
@@ -2568,8 +2568,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "32608250",
       "amount_human": 32.60825,
-      "price_usd": 0.0274508,
-      "usd_value": 0.8951225491
+      "price_usd": 0.02723366,
+      "usd_value": 0.8880419936949999
      },
      {
       "gauge": "bluechip",
@@ -2594,8 +2594,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "77148297",
       "amount_human": 77.148297,
-      "price_usd": 0.0274508,
-      "usd_value": 2.1177824712876
+      "price_usd": 0.02723366,
+      "usd_value": 2.10103049007702
      },
      {
       "gauge": "bluechip",
@@ -2620,8 +2620,8 @@
       "asset_symbol": "ROAR",
       "amount_raw": "236346815572234",
       "amount_human": 236346815.572234,
-      "price_usd": 2.01141798381e-7,
-      "usd_value": 47.53922352582168
+      "price_usd": 1.99543182187e-7,
+      "usd_value": 47.16139567904758
      },
      {
       "gauge": "single",
@@ -2633,8 +2633,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "7101802",
       "amount_human": 7.101802,
-      "price_usd": 0.0274508,
-      "usd_value": 0.19495014634160002
+      "price_usd": 0.02723366,
+      "usd_value": 0.19340806105532
      },
      {
       "gauge": "bluechip",
@@ -2659,8 +2659,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "29172354",
       "amount_human": 29.172354,
-      "price_usd": 0.0274508,
-      "usd_value": 0.8008044551832
+      "price_usd": 0.02723366,
+      "usd_value": 0.7944699702356399
      },
      {
       "gauge": "stable",
@@ -2685,8 +2685,8 @@
       "asset_symbol": "LUNA",
       "amount_raw": "1339060",
       "amount_human": 1.33906,
-      "price_usd": 0.0274508,
-      "usd_value": 0.036758268248
+      "price_usd": 0.02723366,
+      "usd_value": 0.0364675047596
      }
     ],
     "pending_bribes_meta": {
@@ -2700,7 +2700,7 @@
       "amount_raw": "3000000",
       "amount_human": 3,
       "luna_equivalent": 3,
-      "usd_value": 0.0823524
+      "usd_value": 0.08170098
      }
     ],
     "custody": [],
@@ -2718,11 +2718,11 @@
      "non_amplified_lp_usd": 0,
      "total_lp_position_usd": 0,
      "total_pending_rewards_usd": 0,
-     "total_pending_bribes_usd": 118.35970967147671,
+     "total_pending_bribes_usd": 117.41917470843757,
      "total_pending_bribes_count": 19,
-     "total_wallet_balances_usd": 0.0823524,
+     "total_wallet_balances_usd": 0.08170098,
      "total_locked_luna_equivalent": 9517.135281379662,
-     "total_locked_usd": 261.25297718209686,
+     "total_locked_usd": 259.18642642709807,
      "total_potential_vp_gain_human": 25990.245123796616,
      "current_vp_human": 69181.10769,
      "potential_vp_human": 95171.35281379662,
@@ -2731,7 +2731,7 @@
      "inactive_take_exposure_usd": 0,
      "custody_usd": 0,
      "total_includes_custody": true,
-     "total_portfolio_value_usd": 379.69503925357355
+     "total_portfolio_value_usd": 376.68730211553566
     }
    },
    "balances": [
@@ -2742,11 +2742,11 @@
      "symbol_reason": null,
      "amount_raw": "893075644695244",
      "amount_human": 893075644.695244,
-     "price_usd": 2.439231884385137e-7,
+     "price_usd": 2.419845582668211e-7,
      "price_source": "calculated-eris",
      "price_key": "ampROAR",
      "price_match": "catalog_symbol",
-     "usd_value": 217.8418587708451,
+     "usd_value": 216.1105153804351,
      "unpriced_reason": null
     },
     {
@@ -2756,11 +2756,11 @@
      "symbol_reason": null,
      "amount_raw": "146128463",
      "amount_human": 146.128463,
-     "price_usd": 0.999865,
+     "price_usd": 0.999839,
      "price_source": "astroport",
      "price_key": "USDC.inj",
      "price_match": "denom",
-     "usd_value": 146.108735657495,
+     "usd_value": 146.104936317457,
      "unpriced_reason": null
     },
     {
@@ -2771,11 +2771,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "331326104696702",
      "amount_human": 331326104.696702,
-     "price_usd": 2.01141798381e-7,
+     "price_usd": 1.99543182187e-7,
      "price_source": "astroport",
      "price_key": "ROAR",
      "price_match": "denom",
-     "usd_value": 66.64352854926614,
+     "usd_value": 66.11386527280304,
      "unpriced_reason": null
     },
     {
@@ -2786,11 +2786,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "306892746",
      "amount_human": 306.892746,
-     "price_usd": 0.048583893957565,
+     "price_usd": 0.04819958797253194,
      "price_source": "calculated-eris",
      "price_key": "bLUNA",
      "price_match": "catalog_symbol",
-     "usd_value": 14.910044628009931,
+     "usd_value": 14.792103908958898,
      "unpriced_reason": null
     },
     {
@@ -2800,11 +2800,11 @@
      "symbol_reason": null,
      "amount_raw": "3000000",
      "amount_human": 3,
-     "price_usd": 0.0274508,
+     "price_usd": 0.02723366,
      "price_source": "astroport",
      "price_key": "LUNA",
      "price_match": "denom",
-     "usd_value": 0.0823524,
+     "usd_value": 0.08170098,
      "unpriced_reason": null
     },
     {
@@ -2815,11 +2815,11 @@
      "symbol_source": "token-catalog",
      "amount_raw": "1185551",
      "amount_human": 1.185551,
-     "price_usd": 0.06922294521881912,
+     "price_usd": 0.06867538120156591,
      "price_source": "calculated-eris",
      "price_key": "ampLUNA",
      "price_match": "denom",
-     "usd_value": 0.08206733192711624,
+     "usd_value": 0.08141816685889766,
      "unpriced_reason": null
     },
     {
@@ -2903,18 +2903,18 @@
     "source": "dex-data/credia markets + vproxy balances + terra1y6hfmr… portfolio{address}"
    },
    "totals": {
-    "balances_usd": 445.6685873375433,
-    "tla_usd": 261.25297718209686,
+    "balances_usd": 443.2845400265129,
+    "tla_usd": 259.18642642709807,
     "tla_staked_usd": 0,
     "tla_compounder_usd": 0,
-    "tla_locked_usd": 261.25297718209686,
-    "tla_pending_usd": 129.7302993806422,
+    "tla_locked_usd": 259.18642642709807,
+    "tla_pending_usd": 128.69982132488997,
     "delegations_usd": 0,
     "votion_usd": null,
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 706.9215645196401,
+    "known_usd": 702.470966453611,
     "liabilities_usd": 0,
     "unpriced_rows": 1,
     "receipt_rows": 0
@@ -2939,11 +2939,11 @@
      "symbol_reason": null,
      "amount_raw": "2108527",
      "amount_human": 2.108527,
-     "price_usd": 0.0274508,
+     "price_usd": 0.02723366,
      "price_source": "astroport",
      "price_key": "LUNA",
      "price_match": "denom",
-     "usd_value": 0.0578807529716,
+     "usd_value": 0.05742290741882,
      "unpriced_reason": null
     },
     {
@@ -2953,11 +2953,11 @@
      "symbol_reason": null,
      "amount_raw": "14789",
      "amount_human": 0.014789,
-     "price_usd": 0.999865,
+     "price_usd": 0.999839,
      "price_source": "astroport",
      "price_key": "USDC.n",
      "price_match": "denom",
-     "usd_value": 0.014787003485,
+     "usd_value": 0.014786618971,
      "unpriced_reason": null
     },
     {
@@ -2967,11 +2967,11 @@
      "symbol_reason": null,
      "amount_raw": "308",
      "amount_human": 0.000308,
-     "price_usd": 0.999682,
+     "price_usd": 0.999571,
      "price_source": "astroport",
      "price_key": "USDt",
      "price_match": "denom",
-     "usd_value": 0.000307902056,
+     "usd_value": 0.000307867868,
      "unpriced_reason": null
     },
     {
@@ -2981,11 +2981,11 @@
      "symbol_reason": null,
      "amount_raw": "30716218",
      "amount_human": 30.716218,
-     "price_usd": 2.439231884385137e-7,
+     "price_usd": 2.419845582668211e-7,
      "price_source": "calculated-eris",
      "price_key": "ampROAR",
      "price_match": "catalog_symbol",
-     "usd_value": 0.000007492397831332467,
+     "usd_value": 0.00000743285044435738,
      "unpriced_reason": null
     },
     {
@@ -3009,15 +3009,15 @@
       "validator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
       "own_validator": true,
       "luna": 1,
-      "usd_value": 0.0274508,
-      "rewards_luna": 0.5926229498160892,
-      "rewards_usd": 0.016267974070811504
+      "usd_value": 0.02723366,
+      "rewards_luna": 0.59266547006696,
+      "rewards_usd": 0.016140449905543766
      }
     ],
     "luna": 1,
-    "usd_value": 0.0274508,
-    "rewards_luna": 0.5926229498160892,
-    "rewards_usd": 0.016267974070811504,
+    "usd_value": 0.02723366,
+    "rewards_luna": 0.59266547006696,
+    "rewards_usd": 0.016140449905543766,
     "price_basis": "LUNA at network-and-prices"
    },
    "votion": {
@@ -3078,18 +3078,18 @@
     "source": "dex-data/credia markets + vproxy balances + terra1y6hfmr… portfolio{address}"
    },
    "totals": {
-    "balances_usd": 0.07298315091043134,
+    "balances_usd": 0.07252482710826436,
     "tla_usd": null,
     "tla_staked_usd": null,
     "tla_compounder_usd": null,
     "tla_locked_usd": null,
     "tla_pending_usd": null,
-    "delegations_usd": 0.0274508,
+    "delegations_usd": 0.02723366,
     "votion_usd": null,
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 0.10043395091043134,
+    "known_usd": 0.09975848710826435,
     "liabilities_usd": 0,
     "unpriced_rows": 1,
     "receipt_rows": 0
@@ -3099,7 +3099,7 @@
  "rollup": {
   "by_role": {
    "treasury": {
-    "balances_usd": 58782.67661665422,
+    "balances_usd": 58316.72040786054,
     "tla_usd": 0,
     "tla_staked_usd": 0,
     "tla_compounder_usd": 0,
@@ -3110,85 +3110,85 @@
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 58782.67661665422,
+    "known_usd": 58316.72040786054,
     "liabilities_usd": 0
    },
    "all": {
-    "balances_usd": 71423.29562039195,
-    "tla_usd": 69873.422602633,
-    "tla_staked_usd": 6306.909471695444,
-    "tla_compounder_usd": 59825.61222088112,
-    "tla_locked_usd": 3740.900910056428,
-    "tla_pending_usd": 444.6219147937412,
-    "delegations_usd": 0.0274508,
+    "balances_usd": 70885.38264939302,
+    "tla_usd": 69169.64413799703,
+    "tla_staked_usd": 6302.193261822145,
+    "tla_compounder_usd": 59156.141060862865,
+    "tla_locked_usd": 3711.309815312025,
+    "tla_pending_usd": 441.0999913447103,
+    "delegations_usd": 0.02723366,
     "votion_usd": null,
-    "credia_collateral_usd": 3593.519366759637,
+    "credia_collateral_usd": 3584.6254643911693,
     "credia_debt_usd": 0,
-    "credia_net_usd": 3593.519366759637,
-    "known_usd": 144890.26504058458,
+    "credia_net_usd": 3584.6254643911693,
+    "known_usd": 143639.67948544124,
     "liabilities_usd": 0
    },
    "ops": {
-    "balances_usd": 12194.877433249287,
-    "tla_usd": 69612.1696254509,
-    "tla_staked_usd": 6306.909471695444,
-    "tla_compounder_usd": 59825.61222088112,
-    "tla_locked_usd": 3479.647932874331,
-    "tla_pending_usd": 314.891615413099,
+    "balances_usd": 12125.305176678867,
+    "tla_usd": 68910.45771156994,
+    "tla_staked_usd": 6302.193261822145,
+    "tla_compounder_usd": 59156.141060862865,
+    "tla_locked_usd": 3452.123388884927,
+    "tla_pending_usd": 312.40017001982034,
     "delegations_usd": 0,
     "votion_usd": null,
-    "credia_collateral_usd": 3593.519366759637,
+    "credia_collateral_usd": 3584.6254643911693,
     "credia_debt_usd": 0,
-    "credia_net_usd": 3593.519366759637,
-    "known_usd": 85400.56642545981,
+    "credia_net_usd": 3584.6254643911693,
+    "known_usd": 84620.38835263997,
     "liabilities_usd": 0
    },
    "msig": {
-    "balances_usd": 445.6685873375433,
-    "tla_usd": 261.25297718209686,
+    "balances_usd": 443.2845400265129,
+    "tla_usd": 259.18642642709807,
     "tla_staked_usd": 0,
     "tla_compounder_usd": 0,
-    "tla_locked_usd": 261.25297718209686,
-    "tla_pending_usd": 129.7302993806422,
+    "tla_locked_usd": 259.18642642709807,
+    "tla_pending_usd": 128.69982132488997,
     "delegations_usd": 0,
     "votion_usd": null,
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 706.9215645196401,
+    "known_usd": 702.470966453611,
     "liabilities_usd": 0
    },
    "validator": {
-    "balances_usd": 0.07298315091043134,
+    "balances_usd": 0.07252482710826436,
     "tla_usd": null,
     "tla_staked_usd": null,
     "tla_compounder_usd": null,
     "tla_locked_usd": null,
     "tla_pending_usd": null,
-    "delegations_usd": 0.0274508,
+    "delegations_usd": 0.02723366,
     "votion_usd": null,
     "credia_collateral_usd": 0,
     "credia_debt_usd": 0,
     "credia_net_usd": 0,
-    "known_usd": 0.10043395091043134,
+    "known_usd": 0.09975848710826435,
     "liabilities_usd": 0
    }
   },
   "dao": {
-   "balances_usd": 71423.29562039195,
-   "tla_usd": 69873.422602633,
-   "tla_staked_usd": 6306.909471695444,
-   "tla_compounder_usd": 59825.61222088112,
-   "tla_locked_usd": 3740.900910056428,
-   "tla_pending_usd": 444.6219147937412,
-   "delegations_usd": 0.0274508,
+   "balances_usd": 70885.38264939302,
+   "tla_usd": 69169.64413799703,
+   "tla_staked_usd": 6302.193261822145,
+   "tla_compounder_usd": 59156.141060862865,
+   "tla_locked_usd": 3711.309815312025,
+   "tla_pending_usd": 441.0999913447103,
+   "delegations_usd": 0.02723366,
    "votion_usd": null,
-   "credia_collateral_usd": 3593.519366759637,
+   "credia_collateral_usd": 3584.6254643911693,
    "credia_debt_usd": 0,
-   "credia_net_usd": 3593.519366759637,
-   "known_usd": 144890.26504058458,
+   "credia_net_usd": 3584.6254643911693,
+   "known_usd": 143639.67948544124,
    "liabilities_usd": 0,
-   "validator_commission_unclaimed_usd": 706.1300751230249,
+   "validator_commission_unclaimed_usd": 701.5400282728083,
    "credia_note": "collateral counted in known_usd; debt in liabilities_usd; net when both read (1.1.0)"
   },
   "bases": {
@@ -3203,32 +3203,32 @@
   "reference": "phoenix.money portfolio fixture (docs/fixtures)",
   "reference_as_of": "2026-09-21",
   "theirs_total_usd": 189983.4487827113,
-  "ours_total_known_usd": 144890.26504058458,
+  "ours_total_known_usd": 143639.67948544124,
   "by_section": {
    "balances": {
-    "ours_usd": 71423.29562039195,
+    "ours_usd": 70885.38264939302,
     "theirs_usd": 147375.65835253178,
-    "delta_usd": -75952.36273213984
+    "delta_usd": -76490.27570313876
    },
    "tla": {
-    "ours_usd": 6306.909471695444,
+    "ours_usd": 6302.193261822145,
     "theirs_usd": 10935.536155262493,
-    "delta_usd": -4628.6266835670485
+    "delta_usd": -4633.342893440347
    },
    "compounder": {
-    "ours_usd": 59825.61222088112,
+    "ours_usd": 59156.141060862865,
     "theirs_usd": 14424.59058145724,
-    "delta_usd": 45401.02163942388
+    "delta_usd": 44731.550479405625
    },
    "locks": {
-    "ours_usd": 3740.900910056428,
+    "ours_usd": 3711.309815312025,
     "theirs_usd": 7043.262367050593,
-    "delta_usd": -3302.3614569941647
+    "delta_usd": -3331.9525517385678
    },
    "credia": {
-    "ours_usd": 3593.519366759637,
+    "ours_usd": 3584.6254643911693,
     "theirs_usd": 10204.401326409123,
-    "delta_usd": -6610.881959649486
+    "delta_usd": -6619.775862017954
    },
    "votion": {
     "ours_usd": null,
@@ -3240,8 +3240,8 @@
    {
     "address": "terra1tkersa2mqwy2h8exj799qx2xrhdu0dkymk9psp6v0k4kz4tkxucssgluec",
     "label": "LD DAODAO",
-    "ours_known_usd": 58782.67661665422,
-    "ours_balances_usd": 58782.67661665422,
+    "ours_known_usd": 58316.72040786054,
+    "ours_balances_usd": 58316.72040786054,
     "ours_tla_usd": 0,
     "theirs_usd": 96121.06360671985,
     "theirs_by_dapp": {
@@ -3256,12 +3256,12 @@
      "creda": 0,
      "solidcapa": 0
     },
-    "delta_usd": -37338.38699006563,
+    "delta_usd": -37804.34319885931,
     "sections": {
      "balances": {
-      "ours_usd": 58782.67661665422,
+      "ours_usd": 58316.72040786054,
       "theirs_usd": 96121.06360671984,
-      "delta_usd": -37338.386990065614
+      "delta_usd": -37804.34319885929
      },
      "tla": {
       "ours_usd": 0,
@@ -3294,9 +3294,9 @@
    {
     "address": "terra1ksk66lcvzwaanc47nvn3athj4yzcpay8z8ru04",
     "label": "LionDAO ops (Ryan)",
-    "ours_known_usd": 85106.008248695,
-    "ours_balances_usd": 11900.31925648447,
-    "ours_tla_usd": 69612.1696254509,
+    "ours_known_usd": 84328.17057344827,
+    "ours_balances_usd": 11833.087397487168,
+    "ours_tla_usd": 68910.45771156994,
     "theirs_usd": 86816.71273467127,
     "theirs_by_dapp": {
      "balances": 36829.59027855376,
@@ -3310,32 +3310,32 @@
      "creda": 10204.401326409123,
      "solidcapa": 0
     },
-    "delta_usd": -1710.7044859762682,
+    "delta_usd": -2488.5421612229984,
     "sections": {
      "balances": {
-      "ours_usd": 11900.31925648447,
+      "ours_usd": 11833.087397487168,
       "theirs_usd": 45153.10850989494,
-      "delta_usd": -33252.78925341047
+      "delta_usd": -33320.021112407776
      },
      "tla": {
-      "ours_usd": 6306.909471695444,
+      "ours_usd": 6302.193261822145,
       "theirs_usd": 10935.536155262493,
-      "delta_usd": -4628.6266835670485
+      "delta_usd": -4633.342893440347
      },
      "compounder": {
-      "ours_usd": 59825.61222088112,
+      "ours_usd": 59156.141060862865,
       "theirs_usd": 13985.437055842105,
-      "delta_usd": 45840.175165039014
+      "delta_usd": 45170.70400502076
      },
      "locks": {
-      "ours_usd": 3479.647932874331,
+      "ours_usd": 3452.123388884927,
       "theirs_usd": 6538.229687262587,
-      "delta_usd": -3058.5817543882554
+      "delta_usd": -3086.1062983776596
      },
      "credia": {
-      "ours_usd": 3593.519366759637,
+      "ours_usd": 3584.6254643911693,
       "theirs_usd": 10204.401326409123,
-      "delta_usd": -6610.881959649486
+      "delta_usd": -6619.775862017954
      },
      "votion": {
       "ours_usd": null,
@@ -3409,8 +3409,8 @@
    {
     "address": "terra1tgvlyhnqyxgwuw07h986jtnjhkcz72es3u33a9",
     "label": "pixeLions ops (Lew)",
-    "ours_known_usd": 294.5581767648164,
-    "ours_balances_usd": 294.5581767648164,
+    "ours_known_usd": 292.2177791916984,
+    "ours_balances_usd": 292.2177791916984,
     "ours_tla_usd": 0,
     "theirs_usd": 868.0909873495176,
     "theirs_by_dapp": {
@@ -3423,12 +3423,12 @@
      "tla-locks": 0,
      "votion": 0
     },
-    "delta_usd": -573.5328105847012,
+    "delta_usd": -575.8732081578191,
     "sections": {
      "balances": {
-      "ours_usd": 294.5581767648164,
+      "ours_usd": 292.2177791916984,
       "theirs_usd": 428.9374617343828,
-      "delta_usd": -134.3792849695664
+      "delta_usd": -136.71968254268438
      },
      "tla": {
       "ours_usd": 0,
@@ -3461,9 +3461,9 @@
    {
     "address": "terra1xgg9cf94ws2mawr6lyrdvmyxt48xkwgp8gvtsrcg2yktqvk8w2rqxflq06",
     "label": "pixeLions ⍺ msig",
-    "ours_known_usd": 706.9215645196401,
-    "ours_balances_usd": 445.6685873375433,
-    "ours_tla_usd": 261.25297718209686,
+    "ours_known_usd": 702.470966453611,
+    "ours_balances_usd": 443.2845400265129,
+    "ours_tla_usd": 259.18642642709807,
     "theirs_usd": 6177.5814539706535,
     "theirs_by_dapp": {
      "balances": 5055.337352780989,
@@ -3476,12 +3476,12 @@
      "votion": 0,
      "creda": 0
     },
-    "delta_usd": -5470.659889451013,
+    "delta_usd": -5475.110487517042,
     "sections": {
      "balances": {
-      "ours_usd": 445.6685873375433,
+      "ours_usd": 443.2845400265129,
       "theirs_usd": 5672.548774182647,
-      "delta_usd": -5226.880186845104
+      "delta_usd": -5229.264234156134
      },
      "tla": {
       "ours_usd": 0,
@@ -3494,9 +3494,9 @@
       "delta_usd": 0
      },
      "locks": {
-      "ours_usd": 261.25297718209686,
+      "ours_usd": 259.18642642709807,
       "theirs_usd": 505.0326797880057,
-      "delta_usd": -243.77970260590882
+      "delta_usd": -245.8462533609076
      },
      "credia": {
       "ours_usd": 0,
@@ -3514,15 +3514,15 @@
    {
     "address": "terra1pet430t7ykswxuyhh56d4gk6rt7qgu9as43fnu",
     "label": "validator account",
-    "ours_known_usd": 0.10043395091043134,
-    "ours_balances_usd": 0.07298315091043134,
+    "ours_known_usd": 0.09975848710826435,
+    "ours_balances_usd": 0.07252482710826436,
     "ours_tla_usd": null,
     "theirs_usd": null,
     "theirs_by_dapp": null,
     "delta_usd": null,
     "sections": {
      "balances": {
-      "ours_usd": 0.07298315091043134,
+      "ours_usd": 0.07252482710826436,
       "theirs_usd": null,
       "delta_usd": null
      },
@@ -3558,7 +3558,7 @@
   "note": "per section: their dapp keys mapped onto ours (balances = balances+cw20+astroport+skeleton-swap; credia = their collateral rows, no debt). theirs_amount_but_zero_value lists their own unpriced rows. The fixture is a dated capture (reference_as_of) — balances move after it; a delta is a question, not an error"
  },
  "sources": {
-  "credia_markets_as_of": "2026-12-13T14:01:59.613Z",
+  "credia_markets_as_of": "2026-12-13T15:01:56.430Z",
   "credia_markets": 14,
   "feed_denoms_indexed": 20,
   "known_cw20s": 2

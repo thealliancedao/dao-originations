@@ -1,13 +1,56 @@
 {
  "dao": "terra",
  "daoName": "Terra (LUNA) governance",
- "exportedAt": "2026-12-19T12:26:52.737Z",
+ "exportedAt": "2026-12-19T18:26:53.517Z",
  "source": "org dao-governance cron (chain-derived, x/gov)",
  "governanceKind": "x-gov",
- "bondedTokens": "281279717762452",
+ "bondedTokens": "281273263638586",
  "window": "newest 60",
  "proposalCount": 60,
  "proposals": {
+  "l4870": {
+   "id": "l4870",
+   "daoId": "terra",
+   "title": "Hyperlane integration connecting Terra to Ethereum, BNB Chain and Solana",
+   "description": "Hyperlane integration connecting Terra to Ethereum, BNB Chain and Solana. Full proposal: https://forum.phoenix.money/t/proposal-hyperlane-integration-on-terra-community-owned-cross-chain-infrastructure-for-luna-ethereum-bnb-chain-and-solana-v2-0/150",
+   "status": "Deposit",
+   "proposer": "terra1pmcq6lwwfsef5ucxvm6rkfg64kdpdmlay3rqrk",
+   "startHeight": null,
+   "submitTime": "2026-12-19T15:39:42.999835446Z",
+   "votingStartTime": null,
+   "expiration": null,
+   "live": false,
+   "votes": {
+    "yes": 0,
+    "no": 0,
+    "abstain": 0,
+    "total": 0,
+    "noWithVeto": 0
+   },
+   "voting": {
+    "turnout": 0,
+    "yesPercent": 0,
+    "noPercent": 0,
+    "abstainPercent": 0,
+    "vetoPercent": 0,
+    "quorumReached": false,
+    "thresholdReached": false,
+    "vetoed": false,
+    "quorumThreshold": 30,
+    "passThreshold": 50,
+    "vetoThreshold": 33.4
+   },
+   "outcome": "deposit",
+   "outcomeReason": "Status: deposit",
+   "totalPower": 281273263638586,
+   "voters": [],
+   "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
+   "decodedActions": [],
+   "treasuryImpact": null,
+   "rawMsgs": [],
+   "governanceKind": "x-gov",
+   "fetchedAt": "2026-12-19T18:26:51.422Z"
+  },
   "l4869": {
    "id": "l4869",
    "daoId": "terra",
@@ -23,18 +66,18 @@
    },
    "live": true,
    "votes": {
-    "yes": 35530350686528,
+    "yes": 41911219412171,
     "no": 239655000000,
-    "abstain": 205129858510,
-    "total": 36507550545041,
+    "abstain": 205129858459,
+    "total": 42888419270633,
     "noWithVeto": 532415000003
    },
    "voting": {
-    "turnout": 12.979091004305035,
-    "yesPercent": 97.3232938284715,
-    "noPercent": 0.6564532443893405,
-    "abstainPercent": 0.5618833787737201,
-    "vetoPercent": 1.4583695483654422,
+    "turnout": 15.247954503681957,
+    "yesPercent": 97.7215297857081,
+    "noPercent": 0.5587872066063742,
+    "abstainPercent": 0.47828729047950397,
+    "vetoPercent": 1.2413957172060213,
     "quorumReached": false,
     "thresholdReached": true,
     "vetoed": false,
@@ -44,7 +87,7 @@
    },
    "outcome": "pending",
    "outcomeReason": "Voting in progress",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -150,20 +193,20 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:50.889Z",
+   "fetchedAt": "2026-12-19T18:26:51.529Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4869,
-    "read_at": "2026-12-19T12:26:51.280Z",
+    "read_at": "2026-12-19T18:26:51.927Z",
     "validators": 100,
-    "voted": 17,
-    "voted_stake_pct": 11.9437,
-    "voters_total": 31,
+    "voted": 19,
+    "voted_stake_pct": 14.0773,
+    "voters_total": 34,
     "complete": true,
     "by": {
      "yes": {
-      "n": 13,
-      "stake_pct": 11.8751
+      "n": 15,
+      "stake_pct": 14.0088
      },
      "no": {
       "n": 0,
@@ -182,8 +225,8 @@
       "stake_pct": 0
      },
      "none": {
-      "n": 83,
-      "stake_pct": 88.0562
+      "n": 81,
+      "stake_pct": 85.9226
      }
     },
     "list": [
@@ -191,84 +234,84 @@
       "rank": 1,
       "moniker": "KuCoin LUNA Node",
       "operator": "terravaloper1gdvfugy7vt9vk8evntwe54knsqyncmpjzyhljt",
-      "stake_pct": 6.7062,
+      "stake_pct": 6.7068,
       "vote": null
      },
      {
       "rank": 2,
       "moniker": "Allnodes",
       "operator": "terravaloper120ppepaj2lh5vreadx42wnjjznh55vvktp78wk",
-      "stake_pct": 6.6563,
+      "stake_pct": 6.6564,
       "vote": null
      },
      {
       "rank": 3,
       "moniker": "VegasNode",
       "operator": "terravaloper1zan8943qgnkdnrxcpg3krhagpsll7acdpr7kqj",
-      "stake_pct": 5.9835,
+      "stake_pct": 5.9837,
       "vote": "yes"
      },
      {
       "rank": 4,
       "moniker": " polkachu.com",
       "operator": "terravaloper1rr2g4z2ch4cqwl8s70yj94a5l2vakg0v36nmjh",
-      "stake_pct": 4.3656,
+      "stake_pct": 4.3657,
       "vote": null
      },
      {
       "rank": 5,
       "moniker": "DELIGHT",
       "operator": "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
-      "stake_pct": 4.2672,
+      "stake_pct": 4.2676,
       "vote": null
      },
      {
       "rank": 6,
       "moniker": "🦁 The Lion DAO",
       "operator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
-      "stake_pct": 3.5688,
+      "stake_pct": 3.5686,
       "vote": null
      },
      {
       "rank": 7,
       "moniker": "Orbital Command",
       "operator": "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
-      "stake_pct": 3.3807,
+      "stake_pct": 3.3806,
       "vote": null
      },
      {
       "rank": 8,
       "moniker": "Galactic Punks Validator",
       "operator": "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
-      "stake_pct": 3.1393,
+      "stake_pct": 3.1392,
       "vote": null
      },
      {
       "rank": 9,
       "moniker": "Synergy Nodes",
       "operator": "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
-      "stake_pct": 3.0259,
+      "stake_pct": 3.0258,
       "vote": null
      },
      {
       "rank": 10,
       "moniker": "Stakely.io",
       "operator": "terravaloper16vc0num5aaq4mqdh4vjhs02s3ypd0j8c7ujxpm",
-      "stake_pct": 2.9355,
+      "stake_pct": 2.9354,
       "vote": null
      },
      {
       "rank": 11,
       "moniker": "ERIS ⚡️ Delegate for claimdrop",
       "operator": "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j",
-      "stake_pct": 2.7988,
+      "stake_pct": 2.7987,
       "vote": null
      },
      {
       "rank": 12,
       "moniker": "cosmosrescue",
       "operator": "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
-      "stake_pct": 2.5294,
+      "stake_pct": 2.5293,
       "vote": null
      },
      {
@@ -282,28 +325,28 @@
       "rank": 14,
       "moniker": " Lavender.Five Nodes 🐝",
       "operator": "terravaloper1vcd42qfvlvnjwaw7hvl6y32wrzqxvas653yus9",
-      "stake_pct": 2.1339,
-      "vote": null
+      "stake_pct": 2.1337,
+      "vote": "yes"
      },
      {
       "rank": 15,
       "moniker": "Smart Stake",
       "operator": "terravaloper188e99yz54744uhr8xjfxmmplhnuw75xea55zfp",
-      "stake_pct": 2.1249,
+      "stake_pct": 2.125,
       "vote": null
      },
      {
       "rank": 16,
       "moniker": "Terrascope",
       "operator": "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
-      "stake_pct": 1.9082,
+      "stake_pct": 1.9081,
       "vote": null
      },
      {
       "rank": 17,
       "moniker": "Core Dev (Engineering@Terra)",
       "operator": "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
-      "stake_pct": 1.8026,
+      "stake_pct": 1.8027,
       "vote": null
      },
      {
@@ -317,7 +360,7 @@
       "rank": 19,
       "moniker": "Stakin by The Tie",
       "operator": "terravaloper1mgpgp53tynj4djmckxdjhufa7q8lqqjuwnrlqm",
-      "stake_pct": 1.5637,
+      "stake_pct": 1.5636,
       "vote": null
      },
      {
@@ -331,56 +374,56 @@
       "rank": 21,
       "moniker": "WildSage 🧙",
       "operator": "terravaloper1l920a79akuc98hz4389axf9ctcymrf5ays578x",
-      "stake_pct": 1.4728,
+      "stake_pct": 1.4727,
       "vote": null
      },
      {
       "rank": 22,
       "moniker": "Active Nodes",
       "operator": "terravaloper1a9zv7n6pmkzlm3wj6c23qyejqlmyxsl5faanrv",
-      "stake_pct": 1.4213,
+      "stake_pct": 1.4212,
       "vote": null
      },
      {
       "rank": 23,
       "moniker": "LUNAStaker",
       "operator": "terravaloper19kg9ncvkuk08pxz0rnnywh65h5tvux9mlj7tc3",
-      "stake_pct": 1.4117,
+      "stake_pct": 1.4118,
       "vote": null
      },
      {
       "rank": 24,
       "moniker": "HighStakes.ch | Stake for Airdrop",
       "operator": "terravaloper1pgyelqv0hwjavgf6vhdm4e4pt766wfxxczu20l",
-      "stake_pct": 1.394,
+      "stake_pct": 1.3939,
       "vote": "yes"
      },
      {
       "rank": 25,
       "moniker": "Pro-Nodes75",
       "operator": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
-      "stake_pct": 1.2717,
+      "stake_pct": 1.2716,
       "vote": "yes"
      },
      {
       "rank": 26,
       "moniker": "SOLID",
       "operator": "terravaloper1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlakwrw",
-      "stake_pct": 1.2712,
+      "stake_pct": 1.2711,
       "vote": "yes"
      },
      {
       "rank": 27,
       "moniker": "SCV-Security",
       "operator": "terravaloper10c04ysz9uznx2mkenuk3j3esjczyqh0j783nzt",
-      "stake_pct": 1.2395,
+      "stake_pct": 1.2394,
       "vote": null
      },
      {
       "rank": 28,
       "moniker": "Aardvark",
       "operator": "terravaloper1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkrduqx",
-      "stake_pct": 1.1422,
+      "stake_pct": 1.1423,
       "vote": null
      },
      {
@@ -394,7 +437,7 @@
       "rank": 30,
       "moniker": "0base.vc",
       "operator": "terravaloper1plxp55happ379eevsnk2xeuwzsrldsmqduyu36",
-      "stake_pct": 1.0865,
+      "stake_pct": 1.0864,
       "vote": null
      },
      {
@@ -429,14 +472,14 @@
       "rank": 35,
       "moniker": "Secure Secrets",
       "operator": "terravaloper1wzu2j73nvccghywtghku5ch59f67jykw58na64",
-      "stake_pct": 0.7064,
+      "stake_pct": 0.7065,
       "vote": null
      },
      {
       "rank": 36,
       "moniker": "Burrito Node",
       "operator": "terravaloper16x9dcx9pm9j8ykl0td4hptwule706ysjel6500",
-      "stake_pct": 0.7023,
+      "stake_pct": 0.7024,
       "vote": null
      },
      {
@@ -464,7 +507,7 @@
       "rank": 40,
       "moniker": "Y",
       "operator": "terravaloper18pmvpy25zc7x0u8ppefuyyl2zaafe2wut0nm5e",
-      "stake_pct": 0.6064,
+      "stake_pct": 0.6065,
       "vote": null
      },
      {
@@ -548,7 +591,7 @@
       "rank": 52,
       "moniker": "Solva (CryptoCrew)",
       "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
-      "stake_pct": 0.5044,
+      "stake_pct": 0.5045,
       "vote": null
      },
      {
@@ -576,7 +619,7 @@
       "rank": 56,
       "moniker": "FreshSTAKING",
       "operator": "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
-      "stake_pct": 0.3981,
+      "stake_pct": 0.3982,
       "vote": null
      },
      {
@@ -786,7 +829,7 @@
       "rank": 86,
       "moniker": "DEEPSTATE",
       "operator": "terravaloper1re2zywqcy5j9a55mzln0c8wya35qluen2w5vnr",
-      "stake_pct": 0.1156,
+      "stake_pct": 0.1157,
       "vote": null
      },
      {
@@ -885,7 +928,7 @@
       "moniker": "Kynraze",
       "operator": "terravaloper15ssnkvnr2m46ej0lmzpwkd4np5uvsaxauq95fu",
       "stake_pct": 0,
-      "vote": null
+      "vote": "yes"
      }
     ]
    }
@@ -905,17 +948,17 @@
    },
    "live": true,
    "votes": {
-    "yes": 67785761462941,
+    "yes": 67784773850672,
     "no": 0,
-    "abstain": 36394420030200,
-    "total": 104180181493141,
+    "abstain": 36393359117015,
+    "total": 104178132967687,
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 37.0379287642502,
-    "yesPercent": 65.06588920408424,
+    "turnout": 37.03805033582847,
+    "yesPercent": 65.06622063547333,
     "noPercent": 0,
-    "abstainPercent": 34.93411079591576,
+    "abstainPercent": 34.93377936452667,
     "vetoPercent": 0,
     "quorumReached": true,
     "thresholdReached": true,
@@ -926,7 +969,7 @@
    },
    "outcome": "pending",
    "outcomeReason": "Voting in progress",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -956,20 +999,20 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:51.383Z",
+   "fetchedAt": "2026-12-19T18:26:52.035Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4868,
-    "read_at": "2026-12-19T12:26:51.756Z",
+    "read_at": "2026-12-19T18:26:52.435Z",
     "validators": 100,
-    "voted": 29,
+    "voted": 30,
     "voted_stake_pct": 34.6448,
-    "voters_total": 54,
+    "voters_total": 56,
     "complete": true,
     "by": {
      "yes": {
-      "n": 24,
-      "stake_pct": 22.466
+      "n": 25,
+      "stake_pct": 22.4661
      },
      "no": {
       "n": 0,
@@ -981,14 +1024,14 @@
      },
      "abstain": {
       "n": 5,
-      "stake_pct": 12.1788
+      "stake_pct": 12.1787
      },
      "split": {
       "n": 0,
       "stake_pct": 0
      },
      "none": {
-      "n": 71,
+      "n": 70,
       "stake_pct": 65.3551
      }
     },
@@ -997,84 +1040,84 @@
       "rank": 1,
       "moniker": "KuCoin LUNA Node",
       "operator": "terravaloper1gdvfugy7vt9vk8evntwe54knsqyncmpjzyhljt",
-      "stake_pct": 6.7062,
+      "stake_pct": 6.7068,
       "vote": null
      },
      {
       "rank": 2,
       "moniker": "Allnodes",
       "operator": "terravaloper120ppepaj2lh5vreadx42wnjjznh55vvktp78wk",
-      "stake_pct": 6.6563,
+      "stake_pct": 6.6564,
       "vote": null
      },
      {
       "rank": 3,
       "moniker": "VegasNode",
       "operator": "terravaloper1zan8943qgnkdnrxcpg3krhagpsll7acdpr7kqj",
-      "stake_pct": 5.9835,
+      "stake_pct": 5.9837,
       "vote": "abstain"
      },
      {
       "rank": 4,
       "moniker": " polkachu.com",
       "operator": "terravaloper1rr2g4z2ch4cqwl8s70yj94a5l2vakg0v36nmjh",
-      "stake_pct": 4.3656,
+      "stake_pct": 4.3657,
       "vote": "yes"
      },
      {
       "rank": 5,
       "moniker": "DELIGHT",
       "operator": "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
-      "stake_pct": 4.2672,
+      "stake_pct": 4.2676,
       "vote": "yes"
      },
      {
       "rank": 6,
       "moniker": "🦁 The Lion DAO",
       "operator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
-      "stake_pct": 3.5688,
+      "stake_pct": 3.5686,
       "vote": null
      },
      {
       "rank": 7,
       "moniker": "Orbital Command",
       "operator": "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
-      "stake_pct": 3.3807,
+      "stake_pct": 3.3806,
       "vote": null
      },
      {
       "rank": 8,
       "moniker": "Galactic Punks Validator",
       "operator": "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
-      "stake_pct": 3.1393,
+      "stake_pct": 3.1392,
       "vote": null
      },
      {
       "rank": 9,
       "moniker": "Synergy Nodes",
       "operator": "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
-      "stake_pct": 3.0259,
+      "stake_pct": 3.0258,
       "vote": null
      },
      {
       "rank": 10,
       "moniker": "Stakely.io",
       "operator": "terravaloper16vc0num5aaq4mqdh4vjhs02s3ypd0j8c7ujxpm",
-      "stake_pct": 2.9355,
+      "stake_pct": 2.9354,
       "vote": null
      },
      {
       "rank": 11,
       "moniker": "ERIS ⚡️ Delegate for claimdrop",
       "operator": "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j",
-      "stake_pct": 2.7988,
+      "stake_pct": 2.7987,
       "vote": "abstain"
      },
      {
       "rank": 12,
       "moniker": "cosmosrescue",
       "operator": "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
-      "stake_pct": 2.5294,
+      "stake_pct": 2.5293,
       "vote": null
      },
      {
@@ -1088,28 +1131,28 @@
       "rank": 14,
       "moniker": " Lavender.Five Nodes 🐝",
       "operator": "terravaloper1vcd42qfvlvnjwaw7hvl6y32wrzqxvas653yus9",
-      "stake_pct": 2.1339,
+      "stake_pct": 2.1337,
       "vote": "yes"
      },
      {
       "rank": 15,
       "moniker": "Smart Stake",
       "operator": "terravaloper188e99yz54744uhr8xjfxmmplhnuw75xea55zfp",
-      "stake_pct": 2.1249,
+      "stake_pct": 2.125,
       "vote": "yes"
      },
      {
       "rank": 16,
       "moniker": "Terrascope",
       "operator": "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
-      "stake_pct": 1.9082,
+      "stake_pct": 1.9081,
       "vote": null
      },
      {
       "rank": 17,
       "moniker": "Core Dev (Engineering@Terra)",
       "operator": "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
-      "stake_pct": 1.8026,
+      "stake_pct": 1.8027,
       "vote": null
      },
      {
@@ -1123,7 +1166,7 @@
       "rank": 19,
       "moniker": "Stakin by The Tie",
       "operator": "terravaloper1mgpgp53tynj4djmckxdjhufa7q8lqqjuwnrlqm",
-      "stake_pct": 1.5637,
+      "stake_pct": 1.5636,
       "vote": "yes"
      },
      {
@@ -1137,56 +1180,56 @@
       "rank": 21,
       "moniker": "WildSage 🧙",
       "operator": "terravaloper1l920a79akuc98hz4389axf9ctcymrf5ays578x",
-      "stake_pct": 1.4728,
+      "stake_pct": 1.4727,
       "vote": null
      },
      {
       "rank": 22,
       "moniker": "Active Nodes",
       "operator": "terravaloper1a9zv7n6pmkzlm3wj6c23qyejqlmyxsl5faanrv",
-      "stake_pct": 1.4213,
+      "stake_pct": 1.4212,
       "vote": "yes"
      },
      {
       "rank": 23,
       "moniker": "LUNAStaker",
       "operator": "terravaloper19kg9ncvkuk08pxz0rnnywh65h5tvux9mlj7tc3",
-      "stake_pct": 1.4117,
+      "stake_pct": 1.4118,
       "vote": null
      },
      {
       "rank": 24,
       "moniker": "HighStakes.ch | Stake for Airdrop",
       "operator": "terravaloper1pgyelqv0hwjavgf6vhdm4e4pt766wfxxczu20l",
-      "stake_pct": 1.394,
+      "stake_pct": 1.3939,
       "vote": "yes"
      },
      {
       "rank": 25,
       "moniker": "Pro-Nodes75",
       "operator": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
-      "stake_pct": 1.2717,
+      "stake_pct": 1.2716,
       "vote": "yes"
      },
      {
       "rank": 26,
       "moniker": "SOLID",
       "operator": "terravaloper1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlakwrw",
-      "stake_pct": 1.2712,
+      "stake_pct": 1.2711,
       "vote": null
      },
      {
       "rank": 27,
       "moniker": "SCV-Security",
       "operator": "terravaloper10c04ysz9uznx2mkenuk3j3esjczyqh0j783nzt",
-      "stake_pct": 1.2395,
+      "stake_pct": 1.2394,
       "vote": "abstain"
      },
      {
       "rank": 28,
       "moniker": "Aardvark",
       "operator": "terravaloper1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkrduqx",
-      "stake_pct": 1.1422,
+      "stake_pct": 1.1423,
       "vote": null
      },
      {
@@ -1200,7 +1243,7 @@
       "rank": 30,
       "moniker": "0base.vc",
       "operator": "terravaloper1plxp55happ379eevsnk2xeuwzsrldsmqduyu36",
-      "stake_pct": 1.0865,
+      "stake_pct": 1.0864,
       "vote": null
      },
      {
@@ -1235,14 +1278,14 @@
       "rank": 35,
       "moniker": "Secure Secrets",
       "operator": "terravaloper1wzu2j73nvccghywtghku5ch59f67jykw58na64",
-      "stake_pct": 0.7064,
+      "stake_pct": 0.7065,
       "vote": null
      },
      {
       "rank": 36,
       "moniker": "Burrito Node",
       "operator": "terravaloper16x9dcx9pm9j8ykl0td4hptwule706ysjel6500",
-      "stake_pct": 0.7023,
+      "stake_pct": 0.7024,
       "vote": null
      },
      {
@@ -1270,7 +1313,7 @@
       "rank": 40,
       "moniker": "Y",
       "operator": "terravaloper18pmvpy25zc7x0u8ppefuyyl2zaafe2wut0nm5e",
-      "stake_pct": 0.6064,
+      "stake_pct": 0.6065,
       "vote": null
      },
      {
@@ -1354,7 +1397,7 @@
       "rank": 52,
       "moniker": "Solva (CryptoCrew)",
       "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
-      "stake_pct": 0.5044,
+      "stake_pct": 0.5045,
       "vote": null
      },
      {
@@ -1382,7 +1425,7 @@
       "rank": 56,
       "moniker": "FreshSTAKING",
       "operator": "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
-      "stake_pct": 0.3981,
+      "stake_pct": 0.3982,
       "vote": null
      },
      {
@@ -1592,7 +1635,7 @@
       "rank": 86,
       "moniker": "DEEPSTATE",
       "operator": "terravaloper1re2zywqcy5j9a55mzln0c8wya35qluen2w5vnr",
-      "stake_pct": 0.1156,
+      "stake_pct": 0.1157,
       "vote": "yes"
      },
      {
@@ -1691,7 +1734,7 @@
       "moniker": "Kynraze",
       "operator": "terravaloper15ssnkvnr2m46ej0lmzpwkd4np5uvsaxauq95fu",
       "stake_pct": 0,
-      "vote": null
+      "vote": "yes"
      }
     ]
    }
@@ -1711,17 +1754,17 @@
    },
    "live": true,
    "votes": {
-    "yes": 163669579566561,
+    "yes": 183555962215140,
     "no": 0,
-    "abstain": 9434448073087,
-    "total": 173104027639648,
+    "abstain": 19549448282620,
+    "total": 203105410497760,
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 61.54159603709459,
-    "yesPercent": 94.54983907553742,
+    "turnout": 72.209284263411,
+    "yesPercent": 90.37472796283012,
     "noPercent": 0,
-    "abstainPercent": 5.450160924462581,
+    "abstainPercent": 9.625272037169884,
     "vetoPercent": 0,
     "quorumReached": true,
     "thresholdReached": true,
@@ -1732,7 +1775,7 @@
    },
    "outcome": "pending",
    "outcomeReason": "Voting in progress",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -1779,20 +1822,20 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:51.861Z",
+   "fetchedAt": "2026-12-19T18:26:52.552Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4867,
-    "read_at": "2026-12-19T12:26:52.251Z",
+    "read_at": "2026-12-19T18:26:52.942Z",
     "validators": 100,
-    "voted": 50,
-    "voted_stake_pct": 57.7179,
-    "voters_total": 81,
+    "voted": 52,
+    "voted_stake_pct": 67.7541,
+    "voters_total": 83,
     "complete": true,
     "by": {
      "yes": {
-      "n": 46,
-      "stake_pct": 54.5599
+      "n": 47,
+      "stake_pct": 61.2155
      },
      "no": {
       "n": 0,
@@ -1803,16 +1846,16 @@
       "stake_pct": 0
      },
      "abstain": {
-      "n": 4,
-      "stake_pct": 3.1579
+      "n": 5,
+      "stake_pct": 6.5385
      },
      "split": {
       "n": 0,
       "stake_pct": 0
      },
      "none": {
-      "n": 50,
-      "stake_pct": 42.282
+      "n": 48,
+      "stake_pct": 32.2458
      }
     },
     "list": [
@@ -1820,84 +1863,84 @@
       "rank": 1,
       "moniker": "KuCoin LUNA Node",
       "operator": "terravaloper1gdvfugy7vt9vk8evntwe54knsqyncmpjzyhljt",
-      "stake_pct": 6.7062,
+      "stake_pct": 6.7068,
       "vote": null
      },
      {
       "rank": 2,
       "moniker": "Allnodes",
       "operator": "terravaloper120ppepaj2lh5vreadx42wnjjznh55vvktp78wk",
-      "stake_pct": 6.6563,
-      "vote": null
+      "stake_pct": 6.6564,
+      "vote": "yes"
      },
      {
       "rank": 3,
       "moniker": "VegasNode",
       "operator": "terravaloper1zan8943qgnkdnrxcpg3krhagpsll7acdpr7kqj",
-      "stake_pct": 5.9835,
+      "stake_pct": 5.9837,
       "vote": "yes"
      },
      {
       "rank": 4,
       "moniker": " polkachu.com",
       "operator": "terravaloper1rr2g4z2ch4cqwl8s70yj94a5l2vakg0v36nmjh",
-      "stake_pct": 4.3656,
+      "stake_pct": 4.3657,
       "vote": "yes"
      },
      {
       "rank": 5,
       "moniker": "DELIGHT",
       "operator": "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
-      "stake_pct": 4.2672,
+      "stake_pct": 4.2676,
       "vote": "yes"
      },
      {
       "rank": 6,
       "moniker": "🦁 The Lion DAO",
       "operator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
-      "stake_pct": 3.5688,
+      "stake_pct": 3.5686,
       "vote": "yes"
      },
      {
       "rank": 7,
       "moniker": "Orbital Command",
       "operator": "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
-      "stake_pct": 3.3807,
-      "vote": null
+      "stake_pct": 3.3806,
+      "vote": "abstain"
      },
      {
       "rank": 8,
       "moniker": "Galactic Punks Validator",
       "operator": "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
-      "stake_pct": 3.1393,
+      "stake_pct": 3.1392,
       "vote": null
      },
      {
       "rank": 9,
       "moniker": "Synergy Nodes",
       "operator": "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
-      "stake_pct": 3.0259,
+      "stake_pct": 3.0258,
       "vote": "yes"
      },
      {
       "rank": 10,
       "moniker": "Stakely.io",
       "operator": "terravaloper16vc0num5aaq4mqdh4vjhs02s3ypd0j8c7ujxpm",
-      "stake_pct": 2.9355,
+      "stake_pct": 2.9354,
       "vote": "yes"
      },
      {
       "rank": 11,
       "moniker": "ERIS ⚡️ Delegate for claimdrop",
       "operator": "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j",
-      "stake_pct": 2.7988,
+      "stake_pct": 2.7987,
       "vote": "abstain"
      },
      {
       "rank": 12,
       "moniker": "cosmosrescue",
       "operator": "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
-      "stake_pct": 2.5294,
+      "stake_pct": 2.5293,
       "vote": "yes"
      },
      {
@@ -1911,28 +1954,28 @@
       "rank": 14,
       "moniker": " Lavender.Five Nodes 🐝",
       "operator": "terravaloper1vcd42qfvlvnjwaw7hvl6y32wrzqxvas653yus9",
-      "stake_pct": 2.1339,
+      "stake_pct": 2.1337,
       "vote": "yes"
      },
      {
       "rank": 15,
       "moniker": "Smart Stake",
       "operator": "terravaloper188e99yz54744uhr8xjfxmmplhnuw75xea55zfp",
-      "stake_pct": 2.1249,
+      "stake_pct": 2.125,
       "vote": "yes"
      },
      {
       "rank": 16,
       "moniker": "Terrascope",
       "operator": "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
-      "stake_pct": 1.9082,
+      "stake_pct": 1.9081,
       "vote": "yes"
      },
      {
       "rank": 17,
       "moniker": "Core Dev (Engineering@Terra)",
       "operator": "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
-      "stake_pct": 1.8026,
+      "stake_pct": 1.8027,
       "vote": null
      },
      {
@@ -1946,7 +1989,7 @@
       "rank": 19,
       "moniker": "Stakin by The Tie",
       "operator": "terravaloper1mgpgp53tynj4djmckxdjhufa7q8lqqjuwnrlqm",
-      "stake_pct": 1.5637,
+      "stake_pct": 1.5636,
       "vote": "yes"
      },
      {
@@ -1960,56 +2003,56 @@
       "rank": 21,
       "moniker": "WildSage 🧙",
       "operator": "terravaloper1l920a79akuc98hz4389axf9ctcymrf5ays578x",
-      "stake_pct": 1.4728,
+      "stake_pct": 1.4727,
       "vote": "yes"
      },
      {
       "rank": 22,
       "moniker": "Active Nodes",
       "operator": "terravaloper1a9zv7n6pmkzlm3wj6c23qyejqlmyxsl5faanrv",
-      "stake_pct": 1.4213,
+      "stake_pct": 1.4212,
       "vote": "yes"
      },
      {
       "rank": 23,
       "moniker": "LUNAStaker",
       "operator": "terravaloper19kg9ncvkuk08pxz0rnnywh65h5tvux9mlj7tc3",
-      "stake_pct": 1.4117,
+      "stake_pct": 1.4118,
       "vote": "yes"
      },
      {
       "rank": 24,
       "moniker": "HighStakes.ch | Stake for Airdrop",
       "operator": "terravaloper1pgyelqv0hwjavgf6vhdm4e4pt766wfxxczu20l",
-      "stake_pct": 1.394,
+      "stake_pct": 1.3939,
       "vote": "yes"
      },
      {
       "rank": 25,
       "moniker": "Pro-Nodes75",
       "operator": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
-      "stake_pct": 1.2717,
+      "stake_pct": 1.2716,
       "vote": "yes"
      },
      {
       "rank": 26,
       "moniker": "SOLID",
       "operator": "terravaloper1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlakwrw",
-      "stake_pct": 1.2712,
+      "stake_pct": 1.2711,
       "vote": "yes"
      },
      {
       "rank": 27,
       "moniker": "SCV-Security",
       "operator": "terravaloper10c04ysz9uznx2mkenuk3j3esjczyqh0j783nzt",
-      "stake_pct": 1.2395,
+      "stake_pct": 1.2394,
       "vote": "yes"
      },
      {
       "rank": 28,
       "moniker": "Aardvark",
       "operator": "terravaloper1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkrduqx",
-      "stake_pct": 1.1422,
+      "stake_pct": 1.1423,
       "vote": null
      },
      {
@@ -2023,7 +2066,7 @@
       "rank": 30,
       "moniker": "0base.vc",
       "operator": "terravaloper1plxp55happ379eevsnk2xeuwzsrldsmqduyu36",
-      "stake_pct": 1.0865,
+      "stake_pct": 1.0864,
       "vote": "yes"
      },
      {
@@ -2058,14 +2101,14 @@
       "rank": 35,
       "moniker": "Secure Secrets",
       "operator": "terravaloper1wzu2j73nvccghywtghku5ch59f67jykw58na64",
-      "stake_pct": 0.7064,
+      "stake_pct": 0.7065,
       "vote": null
      },
      {
       "rank": 36,
       "moniker": "Burrito Node",
       "operator": "terravaloper16x9dcx9pm9j8ykl0td4hptwule706ysjel6500",
-      "stake_pct": 0.7023,
+      "stake_pct": 0.7024,
       "vote": "yes"
      },
      {
@@ -2093,7 +2136,7 @@
       "rank": 40,
       "moniker": "Y",
       "operator": "terravaloper18pmvpy25zc7x0u8ppefuyyl2zaafe2wut0nm5e",
-      "stake_pct": 0.6064,
+      "stake_pct": 0.6065,
       "vote": null
      },
      {
@@ -2177,7 +2220,7 @@
       "rank": 52,
       "moniker": "Solva (CryptoCrew)",
       "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
-      "stake_pct": 0.5044,
+      "stake_pct": 0.5045,
       "vote": null
      },
      {
@@ -2205,7 +2248,7 @@
       "rank": 56,
       "moniker": "FreshSTAKING",
       "operator": "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
-      "stake_pct": 0.3981,
+      "stake_pct": 0.3982,
       "vote": null
      },
      {
@@ -2415,7 +2458,7 @@
       "rank": 86,
       "moniker": "DEEPSTATE",
       "operator": "terravaloper1re2zywqcy5j9a55mzln0c8wya35qluen2w5vnr",
-      "stake_pct": 0.1156,
+      "stake_pct": 0.1157,
       "vote": "abstain"
      },
      {
@@ -2534,18 +2577,18 @@
    },
    "live": true,
    "votes": {
-    "yes": 153754341187950,
+    "yes": 153749330982286,
     "no": 46719540,
-    "abstain": 4055249939242,
-    "total": 166181560007848,
-    "noWithVeto": 8371922161116
+    "abstain": 23946889709684,
+    "total": 196183175828670,
+    "noWithVeto": 18486908417160
    },
    "voting": {
-    "turnout": 59.08053425600798,
-    "yesPercent": 92.52190265916921,
-    "noPercent": 0.000028113552428917894,
-    "abstainPercent": 2.440252660433859,
-    "vetoPercent": 5.0378165668445,
+    "turnout": 69.74824883489458,
+    "yesPercent": 78.37029364666715,
+    "noPercent": 0.00002381424390886655,
+    "abstainPercent": 12.206393136686303,
+    "vetoPercent": 9.423289402402641,
     "quorumReached": true,
     "thresholdReached": true,
     "vetoed": false,
@@ -2555,7 +2598,7 @@
    },
    "outcome": "pending",
    "outcomeReason": "Voting in progress",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -3110,40 +3153,40 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.358Z",
+   "fetchedAt": "2026-12-19T18:26:53.050Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4866,
-    "read_at": "2026-12-19T12:26:52.736Z",
+    "read_at": "2026-12-19T18:26:53.516Z",
     "validators": 100,
-    "voted": 50,
-    "voted_stake_pct": 55.399,
-    "voters_total": 93,
+    "voted": 52,
+    "voted_stake_pct": 65.4353,
+    "voters_total": 96,
     "complete": true,
     "by": {
      "yes": {
       "n": 46,
-      "stake_pct": 51.2399
+      "stake_pct": 51.2392
      },
      "no": {
       "n": 0,
       "stake_pct": 0
      },
      "no_with_veto": {
-      "n": 1,
-      "stake_pct": 2.7988
+      "n": 2,
+      "stake_pct": 6.1794
      },
      "abstain": {
-      "n": 3,
-      "stake_pct": 1.3602
+      "n": 4,
+      "stake_pct": 8.0166
      },
      "split": {
       "n": 0,
       "stake_pct": 0
      },
      "none": {
-      "n": 50,
-      "stake_pct": 44.6009
+      "n": 48,
+      "stake_pct": 34.5646
      }
     },
     "list": [
@@ -3151,84 +3194,84 @@
       "rank": 1,
       "moniker": "KuCoin LUNA Node",
       "operator": "terravaloper1gdvfugy7vt9vk8evntwe54knsqyncmpjzyhljt",
-      "stake_pct": 6.7062,
+      "stake_pct": 6.7068,
       "vote": null
      },
      {
       "rank": 2,
       "moniker": "Allnodes",
       "operator": "terravaloper120ppepaj2lh5vreadx42wnjjznh55vvktp78wk",
-      "stake_pct": 6.6563,
-      "vote": null
+      "stake_pct": 6.6564,
+      "vote": "abstain"
      },
      {
       "rank": 3,
       "moniker": "VegasNode",
       "operator": "terravaloper1zan8943qgnkdnrxcpg3krhagpsll7acdpr7kqj",
-      "stake_pct": 5.9835,
+      "stake_pct": 5.9837,
       "vote": "yes"
      },
      {
       "rank": 4,
       "moniker": " polkachu.com",
       "operator": "terravaloper1rr2g4z2ch4cqwl8s70yj94a5l2vakg0v36nmjh",
-      "stake_pct": 4.3656,
+      "stake_pct": 4.3657,
       "vote": "yes"
      },
      {
       "rank": 5,
       "moniker": "DELIGHT",
       "operator": "terravaloper1f6wuq93320s6w7vvnkc0576g9mtqfmz9a8wqxk",
-      "stake_pct": 4.2672,
+      "stake_pct": 4.2676,
       "vote": "yes"
      },
      {
       "rank": 6,
       "moniker": "🦁 The Lion DAO",
       "operator": "terravaloper1pet430t7ykswxuyhh56d4gk6rt7qgu9as6a5r0",
-      "stake_pct": 3.5688,
+      "stake_pct": 3.5686,
       "vote": "yes"
      },
      {
       "rank": 7,
       "moniker": "Orbital Command",
       "operator": "terravaloper1lelhxdzwn9ddecv6sv0kcxj5tguurxnzcfs5wf",
-      "stake_pct": 3.3807,
-      "vote": null
+      "stake_pct": 3.3806,
+      "vote": "no_with_veto"
      },
      {
       "rank": 8,
       "moniker": "Galactic Punks Validator",
       "operator": "terravaloper15lsftv92eyssjwkh2393s0nhjc07kryqen2fqf",
-      "stake_pct": 3.1393,
+      "stake_pct": 3.1392,
       "vote": null
      },
      {
       "rank": 9,
       "moniker": "Synergy Nodes",
       "operator": "terravaloper1tm0xkark2ufecmdhgaaw7gqsycyt4qag6py8x6",
-      "stake_pct": 3.0259,
+      "stake_pct": 3.0258,
       "vote": "yes"
      },
      {
       "rank": 10,
       "moniker": "Stakely.io",
       "operator": "terravaloper16vc0num5aaq4mqdh4vjhs02s3ypd0j8c7ujxpm",
-      "stake_pct": 2.9355,
+      "stake_pct": 2.9354,
       "vote": "yes"
      },
      {
       "rank": 11,
       "moniker": "ERIS ⚡️ Delegate for claimdrop",
       "operator": "terravaloper1vm5azhvaxeanc7auxh02y8jmxrk8tj93f43e7j",
-      "stake_pct": 2.7988,
+      "stake_pct": 2.7987,
       "vote": "no_with_veto"
      },
      {
       "rank": 12,
       "moniker": "cosmosrescue",
       "operator": "terravaloper1htey4gcdcass29vn4dwjcuq58mrvv8ra5pjz4k",
-      "stake_pct": 2.5294,
+      "stake_pct": 2.5293,
       "vote": null
      },
      {
@@ -3242,28 +3285,28 @@
       "rank": 14,
       "moniker": " Lavender.Five Nodes 🐝",
       "operator": "terravaloper1vcd42qfvlvnjwaw7hvl6y32wrzqxvas653yus9",
-      "stake_pct": 2.1339,
+      "stake_pct": 2.1337,
       "vote": "yes"
      },
      {
       "rank": 15,
       "moniker": "Smart Stake",
       "operator": "terravaloper188e99yz54744uhr8xjfxmmplhnuw75xea55zfp",
-      "stake_pct": 2.1249,
+      "stake_pct": 2.125,
       "vote": "yes"
      },
      {
       "rank": 16,
       "moniker": "Terrascope",
       "operator": "terravaloper1jt8pcx4sesgztjkjsvjjqtvyfgcehqx09u4exq",
-      "stake_pct": 1.9082,
+      "stake_pct": 1.9081,
       "vote": "yes"
      },
      {
       "rank": 17,
       "moniker": "Core Dev (Engineering@Terra)",
       "operator": "terravaloper14rftkw37eltf74degzajq4s5phg23vjlu9h9as",
-      "stake_pct": 1.8026,
+      "stake_pct": 1.8027,
       "vote": null
      },
      {
@@ -3277,7 +3320,7 @@
       "rank": 19,
       "moniker": "Stakin by The Tie",
       "operator": "terravaloper1mgpgp53tynj4djmckxdjhufa7q8lqqjuwnrlqm",
-      "stake_pct": 1.5637,
+      "stake_pct": 1.5636,
       "vote": "yes"
      },
      {
@@ -3291,56 +3334,56 @@
       "rank": 21,
       "moniker": "WildSage 🧙",
       "operator": "terravaloper1l920a79akuc98hz4389axf9ctcymrf5ays578x",
-      "stake_pct": 1.4728,
+      "stake_pct": 1.4727,
       "vote": "yes"
      },
      {
       "rank": 22,
       "moniker": "Active Nodes",
       "operator": "terravaloper1a9zv7n6pmkzlm3wj6c23qyejqlmyxsl5faanrv",
-      "stake_pct": 1.4213,
+      "stake_pct": 1.4212,
       "vote": "yes"
      },
      {
       "rank": 23,
       "moniker": "LUNAStaker",
       "operator": "terravaloper19kg9ncvkuk08pxz0rnnywh65h5tvux9mlj7tc3",
-      "stake_pct": 1.4117,
+      "stake_pct": 1.4118,
       "vote": "yes"
      },
      {
       "rank": 24,
       "moniker": "HighStakes.ch | Stake for Airdrop",
       "operator": "terravaloper1pgyelqv0hwjavgf6vhdm4e4pt766wfxxczu20l",
-      "stake_pct": 1.394,
+      "stake_pct": 1.3939,
       "vote": "yes"
      },
      {
       "rank": 25,
       "moniker": "Pro-Nodes75",
       "operator": "terravaloper1puzp2yjqps43x7nse33svljc550xjz35jxg432",
-      "stake_pct": 1.2717,
+      "stake_pct": 1.2716,
       "vote": "yes"
      },
      {
       "rank": 26,
       "moniker": "SOLID",
       "operator": "terravaloper1cqc26lnatzxvu0z5nd4yx8m4ecllkm7jlakwrw",
-      "stake_pct": 1.2712,
+      "stake_pct": 1.2711,
       "vote": "yes"
      },
      {
       "rank": 27,
       "moniker": "SCV-Security",
       "operator": "terravaloper10c04ysz9uznx2mkenuk3j3esjczyqh0j783nzt",
-      "stake_pct": 1.2395,
+      "stake_pct": 1.2394,
       "vote": "abstain"
      },
      {
       "rank": 28,
       "moniker": "Aardvark",
       "operator": "terravaloper1wzvgc8j840qtsfsa55kuf9cypqwa2tqnkrduqx",
-      "stake_pct": 1.1422,
+      "stake_pct": 1.1423,
       "vote": null
      },
      {
@@ -3354,7 +3397,7 @@
       "rank": 30,
       "moniker": "0base.vc",
       "operator": "terravaloper1plxp55happ379eevsnk2xeuwzsrldsmqduyu36",
-      "stake_pct": 1.0865,
+      "stake_pct": 1.0864,
       "vote": "yes"
      },
      {
@@ -3389,14 +3432,14 @@
       "rank": 35,
       "moniker": "Secure Secrets",
       "operator": "terravaloper1wzu2j73nvccghywtghku5ch59f67jykw58na64",
-      "stake_pct": 0.7064,
+      "stake_pct": 0.7065,
       "vote": null
      },
      {
       "rank": 36,
       "moniker": "Burrito Node",
       "operator": "terravaloper16x9dcx9pm9j8ykl0td4hptwule706ysjel6500",
-      "stake_pct": 0.7023,
+      "stake_pct": 0.7024,
       "vote": "yes"
      },
      {
@@ -3424,7 +3467,7 @@
       "rank": 40,
       "moniker": "Y",
       "operator": "terravaloper18pmvpy25zc7x0u8ppefuyyl2zaafe2wut0nm5e",
-      "stake_pct": 0.6064,
+      "stake_pct": 0.6065,
       "vote": null
      },
      {
@@ -3508,7 +3551,7 @@
       "rank": 52,
       "moniker": "Solva (CryptoCrew)",
       "operator": "terravaloper199fjq4rnfvz24cktl8cervx8h8e90rukmgdv5x",
-      "stake_pct": 0.5044,
+      "stake_pct": 0.5045,
       "vote": null
      },
      {
@@ -3536,7 +3579,7 @@
       "rank": 56,
       "moniker": "FreshSTAKING",
       "operator": "terravaloper1ygwhuksjq3nymd9n8kmceaxd3vxv97u7ja33aj",
-      "stake_pct": 0.3981,
+      "stake_pct": 0.3982,
       "vote": null
      },
      {
@@ -3746,7 +3789,7 @@
       "rank": 86,
       "moniker": "DEEPSTATE",
       "operator": "terravaloper1re2zywqcy5j9a55mzln0c8wya35qluen2w5vnr",
-      "stake_pct": 0.1156,
+      "stake_pct": 0.1157,
       "vote": "abstain"
      },
      {
@@ -3872,7 +3915,7 @@
     "noWithVeto": 32887102176
    },
    "voting": {
-    "turnout": 65.22185644453654,
+    "turnout": 65.22335303164482,
     "yesPercent": 0.4951228169816521,
     "noPercent": 46.53507472852555,
     "abstainPercent": 52.951876015238916,
@@ -3886,7 +3929,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (1.05% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -3982,7 +4025,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4865,
@@ -4744,7 +4787,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 52.89044090906767,
+    "turnout": 52.89165453830687,
     "yesPercent": 99.7392274500757,
     "noPercent": 0,
     "abstainPercent": 0.2607725499242936,
@@ -4758,7 +4801,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -4796,7 +4839,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4864,
@@ -5558,7 +5601,7 @@
     "noWithVeto": 37770638026680
    },
    "voting": {
-    "turnout": 74.54476733967203,
+    "turnout": 74.54647785120714,
     "yesPercent": 48.17870144328974,
     "noPercent": 2.688427173310263,
     "abstainPercent": 31.11934500629901,
@@ -5572,7 +5615,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -5828,7 +5871,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4863,
@@ -6590,7 +6633,7 @@
     "noWithVeto": 23423313725130
    },
    "voting": {
-    "turnout": 82.07912905295622,
+    "turnout": 82.0810124486934,
     "yesPercent": 53.40573125302414,
     "noPercent": 10.20320418965513,
     "abstainPercent": 26.245477585068606,
@@ -6604,7 +6647,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -6646,7 +6689,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4862,
@@ -7408,7 +7451,7 @@
     "noWithVeto": 9202406636160
    },
    "voting": {
-    "turnout": 73.96569587916966,
+    "turnout": 73.9673931032743,
     "yesPercent": 82.78500079991538,
     "noPercent": 4.416742917326585,
     "abstainPercent": 8.375096228261453,
@@ -7422,7 +7465,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -7502,7 +7545,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4861,
@@ -8264,7 +8307,7 @@
     "noWithVeto": 40798745137228
    },
    "voting": {
-    "turnout": 72.09380467209633,
+    "turnout": 72.09545894360193,
     "yesPercent": 3.3396875207592087,
     "noPercent": 72.84773130209716,
     "abstainPercent": 3.693393477009509,
@@ -8278,7 +8321,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (3.47% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -8358,7 +8401,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4860,
@@ -9120,7 +9163,7 @@
     "noWithVeto": 358124844498
    },
    "voting": {
-    "turnout": 58.722411079620365,
+    "turnout": 58.72375852981849,
     "yesPercent": 94.46803358598137,
     "noPercent": 0.16731997815268243,
     "abstainPercent": 5.147830023377962,
@@ -9134,7 +9177,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -9164,7 +9207,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4858": {
    "id": "l4858",
@@ -9188,7 +9231,7 @@
     "noWithVeto": 27569515999
    },
    "voting": {
-    "turnout": 42.184675394219454,
+    "turnout": 42.1856433679142,
     "yesPercent": 2.758693995291945,
     "noPercent": 31.250522195432513,
     "abstainPercent": 65.96754916581142,
@@ -9202,7 +9245,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (8.11% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: delegators' votes are not captured (they run to thousands). validatorVotes is how each bonded validator's own account voted, read while the vote was open — the chain drops individual votes when a vote closes.",
    "decodedActions": [
@@ -9376,7 +9419,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z",
+   "fetchedAt": "2026-12-19T18:26:53.516Z",
    "validatorVotes": {
     "version": "1.0.0",
     "proposal_id": 4858,
@@ -10138,7 +10181,7 @@
     "noWithVeto": 7378165172014
    },
    "voting": {
-    "turnout": 79.7186881547546,
+    "turnout": 79.72051738758367,
     "yesPercent": 86.43415187865881,
     "noPercent": 3.196082646577113,
     "abstainPercent": 7.079357020321146,
@@ -10152,14 +10195,14 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4856": {
    "id": "l4856",
@@ -10183,7 +10226,7 @@
     "noWithVeto": 37515827777458
    },
    "voting": {
-    "turnout": 87.88786873153572,
+    "turnout": 87.88988541518272,
     "yesPercent": 51.42946727028645,
     "noPercent": 6.946722373662108,
     "abstainPercent": 26.448164510679874,
@@ -10197,14 +10240,14 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4855": {
    "id": "l4855",
@@ -10228,7 +10271,7 @@
     "noWithVeto": 11353378845604
    },
    "voting": {
-    "turnout": 83.09737450658427,
+    "turnout": 83.09928126708141,
     "yesPercent": 76.46197216488704,
     "noPercent": 8.024533065097003,
     "abstainPercent": 10.656144636586612,
@@ -10242,14 +10285,14 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4854": {
    "id": "l4854",
@@ -10273,7 +10316,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 78.68245052204176,
+    "turnout": 78.68425597726058,
     "yesPercent": 84.98966212598373,
     "noPercent": 0.3579728428694648,
     "abstainPercent": 14.652365031146811,
@@ -10287,7 +10330,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10341,7 +10384,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4853": {
    "id": "l4853",
@@ -10365,7 +10408,7 @@
     "noWithVeto": 30055480011262
    },
    "voting": {
-    "turnout": 75.79259228203463,
+    "turnout": 75.79433142628314,
     "yesPercent": 13.815215239894885,
     "noPercent": 27.771796829692715,
     "abstainPercent": 44.3149560087216,
@@ -10379,14 +10422,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (24.81% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4852": {
    "id": "l4852",
@@ -10410,7 +10453,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 72.63285039653157,
+    "turnout": 72.63451703703318,
     "yesPercent": 94.026106342407,
     "noPercent": 0,
     "abstainPercent": 5.973893657593,
@@ -10424,7 +10467,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10462,7 +10505,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4851": {
    "id": "l4851",
@@ -10486,7 +10529,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 84.91224270050297,
+    "turnout": 84.91419110514349,
     "yesPercent": 97.69646231154874,
     "noPercent": 0,
     "abstainPercent": 2.303537688451253,
@@ -10500,7 +10543,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10538,7 +10581,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4849": {
    "id": "l4849",
@@ -10562,7 +10605,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 91.23574776429267,
+    "turnout": 91.23784126869994,
     "yesPercent": 99.99997888980894,
     "noPercent": 0.00002111019104750802,
     "abstainPercent": 0,
@@ -10576,7 +10619,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10614,7 +10657,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.516Z"
   },
   "l4848": {
    "id": "l4848",
@@ -10638,7 +10681,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 81.99594375438997,
+    "turnout": 81.99782524134915,
     "yesPercent": 76.55928880779396,
     "noPercent": 0.2240797259237321,
     "abstainPercent": 23.2166314662823,
@@ -10652,7 +10695,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10692,7 +10735,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4847": {
    "id": "l4847",
@@ -10716,7 +10759,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 76.85519793296152,
+    "turnout": 76.8569614598634,
     "yesPercent": 25.40767473980688,
     "noPercent": 16.082689699532615,
     "abstainPercent": 58.50963556066051,
@@ -10730,7 +10773,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10764,7 +10807,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4846": {
    "id": "l4846",
@@ -10788,7 +10831,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 78.9178434259326,
+    "turnout": 78.91965428250005,
     "yesPercent": 99.99940105169597,
     "noPercent": 0,
     "abstainPercent": 0.0005989483040355793,
@@ -10802,7 +10845,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10840,7 +10883,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4845": {
    "id": "l4845",
@@ -10864,7 +10907,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 91.79856693396916,
+    "turnout": 91.80067335288024,
     "yesPercent": 99.99941203274918,
     "noPercent": 3.872805450858706e-8,
     "abstainPercent": 0.0005879285227693828,
@@ -10878,7 +10921,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10916,7 +10959,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4844": {
    "id": "l4844",
@@ -10940,7 +10983,7 @@
     "noWithVeto": 13086009
    },
    "voting": {
-    "turnout": 86.41191697788312,
+    "turnout": 86.41389979419655,
     "yesPercent": 66.09979433602653,
     "noPercent": 7.820829876731198,
     "abstainPercent": 26.07937040336492,
@@ -10954,7 +10997,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -10992,7 +11035,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4842": {
    "id": "l4842",
@@ -11016,7 +11059,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 84.91042171612175,
+    "turnout": 84.91237007897779,
     "yesPercent": 99.99644347181884,
     "noPercent": 0.0000021353583157513627,
     "abstainPercent": 0.003554392822839666,
@@ -11030,7 +11073,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11068,7 +11111,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4838": {
    "id": "l4838",
@@ -11092,7 +11135,7 @@
     "noWithVeto": 1310300000
    },
    "voting": {
-    "turnout": 92.96121207348533,
+    "turnout": 92.96334517056572,
     "yesPercent": 95.07636782083097,
     "noPercent": 0.00006796081445629861,
     "abstainPercent": 4.923063111266539,
@@ -11106,7 +11149,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11176,7 +11219,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4837": {
    "id": "l4837",
@@ -11200,7 +11243,7 @@
     "noWithVeto": 182043389148322
    },
    "voting": {
-    "turnout": 65.29336527739092,
+    "turnout": 65.29486350534788,
     "yesPercent": 0.008586658575025647,
     "noPercent": 0.8699259622173546,
     "abstainPercent": 0.00008415364315610284,
@@ -11214,14 +11257,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0.01% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4836": {
    "id": "l4836",
@@ -11245,7 +11288,7 @@
     "noWithVeto": 215550945
    },
    "voting": {
-    "turnout": 71.7875878800554,
+    "turnout": 71.78923512508048,
     "yesPercent": 22.021442640369813,
     "noPercent": 35.316077080806174,
     "abstainPercent": 42.662373530232706,
@@ -11259,7 +11302,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (38.41% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11293,7 +11336,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4835": {
    "id": "l4835",
@@ -11317,7 +11360,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 90.12802806485085,
+    "turnout": 90.13009615141337,
     "yesPercent": 99.99992807437181,
     "noPercent": 0,
     "abstainPercent": 0.00007192562820016346,
@@ -11331,7 +11374,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11369,7 +11412,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4834": {
    "id": "l4834",
@@ -11393,7 +11436,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 114.83198878418284,
+    "turnout": 114.83462373024847,
     "yesPercent": 99.99992612013642,
     "noPercent": 0,
     "abstainPercent": 0.00007387986358704935,
@@ -11407,7 +11450,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11445,7 +11488,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4833": {
    "id": "l4833",
@@ -11469,7 +11512,7 @@
     "noWithVeto": 279451517203458
    },
    "voting": {
-    "turnout": 100.13671317061323,
+    "turnout": 100.13901091744482,
     "yesPercent": 0.00005018917306037997,
     "noPercent": 0.7855471551894342,
     "abstainPercent": 0,
@@ -11483,14 +11526,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4832": {
    "id": "l4832",
@@ -11514,7 +11557,7 @@
     "noWithVeto": 5909633154
    },
    "voting": {
-    "turnout": 110.03469202860983,
+    "turnout": 110.03721689543409,
     "yesPercent": 53.09183392505924,
     "noPercent": 4.236165181988879,
     "abstainPercent": 42.67009151249723,
@@ -11528,7 +11571,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11562,7 +11605,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4831": {
    "id": "l4831",
@@ -11586,7 +11629,7 @@
     "noWithVeto": 254060068988388
    },
    "voting": {
-    "turnout": 91.11223939624765,
+    "turnout": 91.11433006661981,
     "yesPercent": 0.001593041722432568,
     "noPercent": 0.8647167242385796,
     "abstainPercent": 0,
@@ -11600,14 +11643,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4830": {
    "id": "l4830",
@@ -11631,7 +11674,7 @@
     "noWithVeto": 10490278474
    },
    "voting": {
-    "turnout": 97.5179528138296,
+    "turnout": 97.52019047032945,
     "yesPercent": 6.158431380472216,
     "noPercent": 42.44265683829471,
     "abstainPercent": 51.39508737494252,
@@ -11645,14 +11688,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (12.67% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4829": {
    "id": "l4829",
@@ -11676,7 +11719,7 @@
     "noWithVeto": 84500000
    },
    "voting": {
-    "turnout": 102.26356019821843,
+    "turnout": 102.26590674789031,
     "yesPercent": 82.96132556893176,
     "noPercent": 1.8279017730488771,
     "abstainPercent": 15.210743281699852,
@@ -11690,7 +11733,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11728,7 +11771,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4828": {
    "id": "l4828",
@@ -11752,7 +11795,7 @@
     "noWithVeto": 115255872
    },
    "voting": {
-    "turnout": 106.33872507804686,
+    "turnout": 106.34116513685134,
     "yesPercent": 99.9998729375959,
     "noPercent": 0,
     "abstainPercent": 0.00008852937113693257,
@@ -11766,7 +11809,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11804,7 +11847,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4824": {
    "id": "l4824",
@@ -11828,7 +11871,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 107.35716980206793,
+    "turnout": 107.35963323020484,
     "yesPercent": 99.99997223499027,
     "noPercent": 0.00002493126822422,
     "abstainPercent": 0.000002833741507793935,
@@ -11842,7 +11885,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -11880,7 +11923,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4823": {
    "id": "l4823",
@@ -11904,7 +11947,7 @@
     "noWithVeto": 2171826866
    },
    "voting": {
-    "turnout": 81.38996741758368,
+    "turnout": 81.39183499975046,
     "yesPercent": 42.9506841335065,
     "noPercent": 10.084447059776874,
     "abstainPercent": 46.963920135096025,
@@ -11918,7 +11961,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12026,7 +12069,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4822": {
    "id": "l4822",
@@ -12050,7 +12093,7 @@
     "noWithVeto": 10000000
    },
    "voting": {
-    "turnout": 96.69219258171447,
+    "turnout": 96.69441129023913,
     "yesPercent": 74.1304401278549,
     "noPercent": 0.014769516100532497,
     "abstainPercent": 25.85478667924316,
@@ -12064,7 +12107,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12106,7 +12149,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.736Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4820": {
    "id": "l4820",
@@ -12130,7 +12173,7 @@
     "noWithVeto": 190549202707489
    },
    "voting": {
-    "turnout": 68.71239654609434,
+    "turnout": 68.7139732274778,
     "yesPercent": 0.002373968370492608,
     "noPercent": 1.4072987609009673,
     "abstainPercent": 0.0001557374221978778,
@@ -12144,14 +12187,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4819": {
    "id": "l4819",
@@ -12175,7 +12218,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 102.57599396870563,
+    "turnout": 102.57834768751341,
     "yesPercent": 83.31621116930114,
     "noPercent": 1.4108185558600679,
     "abstainPercent": 15.272970274838782,
@@ -12189,7 +12232,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12227,7 +12270,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4818": {
    "id": "l4818",
@@ -12251,7 +12294,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 97.6962329226679,
+    "turnout": 97.6984746700006,
     "yesPercent": 98.67436490725542,
     "noPercent": 1.8694599084519105e-7,
     "abstainPercent": 1.3256349057985912,
@@ -12265,7 +12308,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12303,7 +12346,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4817": {
    "id": "l4817",
@@ -12327,7 +12370,7 @@
     "noWithVeto": 0
    },
    "voting": {
-    "turnout": 85.52244605284902,
+    "turnout": 85.52440845927546,
     "yesPercent": 82.05338394767175,
     "noPercent": 0.00005217052347636493,
     "abstainPercent": 17.946563881804785,
@@ -12341,7 +12384,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12449,7 +12492,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4816": {
    "id": "l4816",
@@ -12473,7 +12516,7 @@
     "noWithVeto": 383005493
    },
    "voting": {
-    "turnout": 123.33005080509861,
+    "turnout": 123.332880748528,
     "yesPercent": 52.19272244434791,
     "noPercent": 17.23625609174213,
     "abstainPercent": 30.57091105663915,
@@ -12487,7 +12530,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12525,7 +12568,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4814": {
    "id": "l4814",
@@ -12549,7 +12592,7 @@
     "noWithVeto": 4669634538
    },
    "voting": {
-    "turnout": 130.29859605343876,
+    "turnout": 130.3015858977902,
     "yesPercent": 3.756494134238949,
     "noPercent": 53.640269772768754,
     "abstainPercent": 42.601961989404735,
@@ -12563,7 +12606,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (6.54% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12601,7 +12644,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4813": {
    "id": "l4813",
@@ -12625,7 +12668,7 @@
     "noWithVeto": 173942998
    },
    "voting": {
-    "turnout": 128.08108698706107,
+    "turnout": 128.08402594823218,
     "yesPercent": 78.24296006644813,
     "noPercent": 0.003623137362616651,
     "abstainPercent": 21.753368514380792,
@@ -12639,7 +12682,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12677,7 +12720,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4812": {
    "id": "l4812",
@@ -12701,7 +12744,7 @@
     "noWithVeto": 2238420663
    },
    "voting": {
-    "turnout": 134.23735169092325,
+    "turnout": 134.24043191434743,
     "yesPercent": 11.942913836633904,
     "noPercent": 76.55415019139285,
     "abstainPercent": 11.502343142328026,
@@ -12715,7 +12758,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (13.5% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12757,7 +12800,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4811": {
    "id": "l4811",
@@ -12781,7 +12824,7 @@
     "noWithVeto": 2242326672
    },
    "voting": {
-    "turnout": 128.46060848865847,
+    "turnout": 128.46355615836714,
     "yesPercent": 3.259615054166909,
     "noPercent": 75.02167507219548,
     "abstainPercent": 21.71808930404695,
@@ -12795,7 +12838,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (4.16% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12837,7 +12880,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4810": {
    "id": "l4810",
@@ -12861,7 +12904,7 @@
     "noWithVeto": 2464888759
    },
    "voting": {
-    "turnout": 127.79333787847425,
+    "turnout": 127.79627023692612,
     "yesPercent": 0.016450937315551722,
     "noPercent": 83.91293446986461,
     "abstainPercent": 16.069928866699282,
@@ -12875,7 +12918,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0.02% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -12917,7 +12960,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4809": {
    "id": "l4809",
@@ -12941,7 +12984,7 @@
     "noWithVeto": 325805131661258
    },
    "voting": {
-    "turnout": 115.83479671337172,
+    "turnout": 115.83745466996635,
     "yesPercent": 0.0018220646365196113,
     "noPercent": 0.0022865767462380347,
     "abstainPercent": 0.0003900432603748832,
@@ -12955,14 +12998,14 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4807": {
    "id": "l4807",
@@ -12986,7 +13029,7 @@
     "noWithVeto": 2760134390
    },
    "voting": {
-    "turnout": 143.09832139144004,
+    "turnout": 143.10160493954314,
     "yesPercent": 98.97896590866556,
     "noPercent": 0.00003714829468394941,
     "abstainPercent": 1.0203112065321358,
@@ -13000,7 +13043,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13038,7 +13081,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4805": {
    "id": "l4805",
@@ -13062,7 +13105,7 @@
     "noWithVeto": 5549472
    },
    "voting": {
-    "turnout": 165.81714155119508,
+    "turnout": 165.8209464075715,
     "yesPercent": 99.99990082668123,
     "noPercent": 0.000040462547534110126,
     "abstainPercent": 0.000057520944242685226,
@@ -13076,7 +13119,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13114,7 +13157,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4803": {
    "id": "l4803",
@@ -13138,7 +13181,7 @@
     "noWithVeto": 1658830173363
    },
    "voting": {
-    "turnout": 145.1148519941745,
+    "turnout": 145.1181818137864,
     "yesPercent": 54.270936894912346,
     "noPercent": 22.301417428155066,
     "abstainPercent": 23.021247598755608,
@@ -13152,7 +13195,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13186,7 +13229,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4802": {
    "id": "l4802",
@@ -13210,7 +13253,7 @@
     "noWithVeto": 96876274
    },
    "voting": {
-    "turnout": 157.68043728146682,
+    "turnout": 157.68405543222988,
     "yesPercent": 91.17411858312244,
     "noPercent": 3.20686521995142,
     "abstainPercent": 5.618994354484029,
@@ -13224,7 +13267,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13276,7 +13319,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4801": {
    "id": "l4801",
@@ -13300,7 +13343,7 @@
     "noWithVeto": 33329368
    },
    "voting": {
-    "turnout": 160.90893293606223,
+    "turnout": 160.91262516820288,
     "yesPercent": 97.84292413055506,
     "noPercent": 1.0847024921296777,
     "abstainPercent": 1.072366013404677,
@@ -13314,7 +13357,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13366,7 +13409,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4799": {
    "id": "l4799",
@@ -13390,7 +13433,7 @@
     "noWithVeto": 339184804537829
    },
    "voting": {
-    "turnout": 121.62228347352058,
+    "turnout": 121.62507423035345,
     "yesPercent": 0.008318116983994156,
     "noPercent": 0.842448078399606,
     "abstainPercent": 0.0010377335065699495,
@@ -13404,7 +13447,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (0.01% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13438,7 +13481,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4798": {
    "id": "l4798",
@@ -13462,7 +13505,7 @@
     "noWithVeto": 1904000000
    },
    "voting": {
-    "turnout": 171.38703463225866,
+    "turnout": 171.39096729594746,
     "yesPercent": 99.99959424896196,
     "noPercent": 0.000005828944734213266,
     "abstainPercent": 0.00000496441452788852,
@@ -13476,7 +13519,7 @@
    },
    "outcome": "passed",
    "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13514,7 +13557,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   },
   "l4797": {
    "id": "l4797",
@@ -13538,7 +13581,7 @@
     "noWithVeto": 78830091567
    },
    "voting": {
-    "turnout": 168.24164543553354,
+    "turnout": 168.24550592481367,
     "yesPercent": 21.013757288580344,
     "noPercent": 50.55080455168854,
     "abstainPercent": 28.41878026526948,
@@ -13552,7 +13595,7 @@
    },
    "outcome": "rejected",
    "outcomeReason": "Did not reach pass threshold (29.36% yes < 50% needed)",
-   "totalPower": 281279717762452,
+   "totalPower": 281273263638586,
    "voters": [],
    "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
    "decodedActions": [
@@ -13586,83 +13629,7 @@
     }
    ],
    "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
-  },
-  "l4792": {
-   "id": "l4792",
-   "daoId": "terra",
-   "title": "v2.6.0",
-   "description": "This software upgrade proposal follows the TFL strategic plan to add a fee sharing module to encourage developers to build on Terra. Full information regarding the chain upgrade can be found here https://github.com/terra-money/core/releases/tag/v2.6.0",
-   "status": "Passed",
-   "proposer": "terra1a6223ethkywvv95r2xygcjkxcvfdk7vespfkt4",
-   "startHeight": null,
-   "submitTime": "2023-11-03T06:29:06.794633307Z",
-   "votingStartTime": "2023-11-03T11:49:19.962083250Z",
-   "expiration": {
-    "at_time_iso": "2023-11-10T11:49:19.962Z"
-   },
-   "live": false,
-   "votes": {
-    "yes": 251146727099405,
-    "no": 1364410,
-    "abstain": 800000,
-    "total": 251146730163815,
-    "noWithVeto": 900000
-   },
-   "voting": {
-    "turnout": 89.28718080409726,
-    "yesPercent": 99.99999877983281,
-    "noPercent": 5.432720541931957e-7,
-    "abstainPercent": 3.1853888739789106e-7,
-    "vetoPercent": 3.583562483226275e-7,
-    "quorumReached": true,
-    "thresholdReached": true,
-    "vetoed": false,
-    "quorumThreshold": 30,
-    "passThreshold": 50,
-    "vetoThreshold": 33.4
-   },
-   "outcome": "passed",
-   "outcomeReason": "Proposal passed",
-   "totalPower": 281279717762452,
-   "voters": [],
-   "votersNote": "x/gov: per-voter list not captured (validator + delegator votes run to thousands); the chain tally is the record.",
-   "decodedActions": [
-    {
-     "type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
-     "trusted": false,
-     "verificationStatus": "not_yet_verified",
-     "raw": {
-      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
-      "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
-      "plan": {
-       "name": "v2.6",
-       "time": "0001-01-01T00:00:00Z",
-       "height": "7722000",
-       "info": "{\"binaries\": {\"linux/amd64\": \"https://github.com/terra-money/core/releases/download/v2.6.0/terra_2.6.0_Linux_x86_64.tar.gz?checksum=sha256:6e186477d42a71e2022020d73d4bbb439b3026ce307feea540faaef0bc65462d\"}},",
-       "upgraded_client_state": null
-      }
-     }
-    }
-   ],
-   "treasuryImpact": null,
-   "rawMsgs": [
-    {
-     "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade": {
-      "@type": "/cosmos.upgrade.v1beta1.MsgSoftwareUpgrade",
-      "authority": "terra10d07y265gmmuvt4z0w9aw880jnsr700juxf95n",
-      "plan": {
-       "name": "v2.6",
-       "time": "0001-01-01T00:00:00Z",
-       "height": "7722000",
-       "info": "{\"binaries\": {\"linux/amd64\": \"https://github.com/terra-money/core/releases/download/v2.6.0/terra_2.6.0_Linux_x86_64.tar.gz?checksum=sha256:6e186477d42a71e2022020d73d4bbb439b3026ce307feea540faaef0bc65462d\"}},",
-       "upgraded_client_state": null
-      }
-     }
-    }
-   ],
-   "governanceKind": "x-gov",
-   "fetchedAt": "2026-12-19T12:26:52.737Z"
+   "fetchedAt": "2026-12-19T18:26:53.517Z"
   }
  }
 }

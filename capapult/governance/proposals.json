@@ -1,28 +1,179 @@
 {
  "dao": "capapult",
  "daoName": "Capapult (CAPA)",
- "exportedAt": "2026-12-22T18:25:49.581Z",
+ "exportedAt": "2026-12-23T00:25:45.569Z",
  "source": "org dao-governance cron (chain-derived, anchor-gov)",
  "governanceKind": "anchor-gov",
  "govAddress": "terra1sf66d5vap897xlvv2hlcp4l20y4pp42r6ala4snk8mgd246jvufqwe0cnm",
- "proposalCount": 21,
+ "proposalCount": 22,
  "proposals": {
+  "c22": {
+   "id": "c22",
+   "daoId": "capapult",
+   "title": "Close USDC.n (Noble) deposits before 12 January",
+   "description": "Circle is ending USDC on Noble, and the Noble USDC contract pauses on 12 January 2027 (forum.phoenix.money/t/149). After that, USDC.n on Terra may not be able to go back to Noble and could trade below $1, while Solid's oracle keeps pricing it at $1.\n\nThe USDC.n market is withdraw-only in the app, but the contract still takes deposits: the cap is 35,000 and about 914 is deposited. Anyone could deposit cheap USDC.n and borrow SOLID against it at 95%.\n\nOn execution this poll sets the USDC.n deposit cap to 2,000 (custody terra1shc5n0sqg30fzvg0e2j826j0g73ypmjw9vkf592ghdph5dhau25qha2rks). The contract does not allow a cap below what is deposited. Nothing else changes: open positions stay as they are and can repay and withdraw at any time.\n\nIf you borrow against USDC.n, repay and withdraw before 12 January.",
+   "link": "https://app.solidcapa.com/governance",
+   "status": "Open",
+   "proposer": "terra1wn5mgk6efjzry9qvdry8fc8gd6v7lmv7502gt4",
+   "startHeight": null,
+   "expiration": {
+    "at_height": 24419388,
+    "at_time_iso": "2026-12-29T14:14:17.726Z",
+    "estimated": true,
+    "estimate_basis": "height 24320554 + 5.75s/block"
+   },
+   "live": true,
+   "votes": {
+    "yes": 60775030687952,
+    "no": 0,
+    "abstain": 0,
+    "total": 60775030687952
+   },
+   "voting": {
+    "turnout": 37.28044484045633,
+    "yesPercent": 100,
+    "noPercent": 0,
+    "abstainPercent": 0,
+    "quorumReached": true,
+    "thresholdReached": true,
+    "quorumThreshold": 30,
+    "passThreshold": 50
+   },
+   "outcome": "pending",
+   "outcomeReason": "Voting in progress",
+   "totalPower": 163021205750205,
+   "voters": [
+    {
+     "address": "terra14gvc6zysjwcxthan290sjhddk365tdkzzn7a53",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 10226944004060
+    },
+    {
+     "address": "terra1q0q3gw737l3xqzpeewkc3t42y7pddg40tvuktr",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 8284834447130
+    },
+    {
+     "address": "terra15g4l56kwce6r2whmgdeknwdjwx0jttdxrx7jz5",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 7226692222888
+    },
+    {
+     "address": "terra13mypj4s89p56wcq5a3s2tch5kuw7w3945973pw",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 6375326304621
+    },
+    {
+     "address": "terra1gl8pr2xghfetskkd60ev6sy79mnlylmcdf8ppe",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 5684722792802
+    },
+    {
+     "address": "terra1tvemey847va2gc3tl2626hcxzp37knmy3x8a9q",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 4910735690812
+    },
+    {
+     "address": "terra1je9hqw9m8guxwny2qd6j802cqafp5av8vq4pf2",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 4226712207561
+    },
+    {
+     "address": "terra17kd3mufq333r0hmuprn2gsamfkveljg0eqaqed",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 3891830805226
+    },
+    {
+     "address": "terra1gszaqmyt9pmhg38cpax3vprccpjuczzp40m35s",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 3771225101981
+    },
+    {
+     "address": "terra1myw3av4f2rmzzgltthdvw0jxkkvp8tg2kxz0jz",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 2575675505203
+    },
+    {
+     "address": "terra10ldzm9m9jj2ngceey9weneu8x0dz22dq06r9uv",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 2180412650324
+    },
+    {
+     "address": "terra1wn5mgk6efjzry9qvdry8fc8gd6v7lmv7502gt4",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 1022088397746
+    },
+    {
+     "address": "terra1x9jh7pl623jaj8dlt4q53mpmv5mv5nlpzdpxfs",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 303550269205
+    },
+    {
+     "address": "terra10mjjesx7rv7h0ktwuargvzxvahvc04p7kneux8",
+     "name": "Unknown Member",
+     "vote": "yes",
+     "power": 94280288393
+    }
+   ],
+   "decodedActions": [
+    {
+     "type": "wasm.execute",
+     "contract": "terra1shc5n0sqg30fzvg0e2j826j0g73ypmjw9vkf592ghdph5dhau25qha2rks",
+     "contractName": "Solid Protocol — USDC collateral market",
+     "action": "update_config",
+     "trusted": true,
+     "actionAllowed": true,
+     "verificationStatus": "trusted",
+     "funds": [],
+     "args": {
+      "max_deposit": "2000000000"
+     }
+    }
+   ],
+   "treasuryImpact": null,
+   "rawMsgs": [
+    {
+     "wasm": {
+      "execute": {
+       "contract_addr": "terra1shc5n0sqg30fzvg0e2j826j0g73ypmjw9vkf592ghdph5dhau25qha2rks",
+       "msg": "eyJ1cGRhdGVfY29uZmlnIjp7Im1heF9kZXBvc2l0IjoiMjAwMDAwMDAwMCJ9fQ==",
+       "funds": []
+      }
+     }
+    }
+   ],
+   "governanceKind": "anchor-gov",
+   "fetchedAt": "2026-12-23T00:25:43.159Z"
+  },
   "c21": {
    "id": "c21",
    "daoId": "capapult",
    "title": "Backup rewards for the USDC.inj-SOLID pool",
    "description": "The USDC.inj-SOLID pool keeps SOLID close to $1. Its LP rewards come from TLA, and ERIS is ending its work on TLA. PD can keep TLA running if Terra proposal 4866 passes, so this poll is only a backup.\n\nIf TLA rewards for this pool stop and are not back within 3 days, Solid Bribes (terra1ryfdu7azw4hm60tzgan042vgtyk36qqzvv9y8g) pays 300,000 CAPA per week directly to LPs who stake USDC.inj-SOLID on Astroport. LPs in TLA would need to move their LP there to get it. This replaces TLA bribes while it runs.\n\nThe CAPA comes from what polls 15 and 16 already approved and is not yet spent. No new CAPA leaves the community pool. It stops when TLA rewards are back, or after 10 weeks. Continuing after that needs a new poll.\n\nIf TLA keeps running, nothing happens and the CAPA stays where it is.",
    "link": "https://app.solidcapa.com/governance",
-   "status": "Open",
+   "status": "Passed",
    "proposer": "terra1wn5mgk6efjzry9qvdry8fc8gd6v7lmv7502gt4",
    "startHeight": null,
    "expiration": {
     "at_height": 24314582,
-    "at_time_iso": "2026-12-22T14:52:34.740Z",
+    "at_time_iso": "2026-12-22T14:53:24.331Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
-   "live": true,
+   "live": false,
    "votes": {
     "yes": 73853173130604,
     "no": 0,
@@ -39,148 +190,15 @@
     "quorumThreshold": 30,
     "passThreshold": 50
    },
-   "outcome": "pending",
-   "outcomeReason": "Voting in progress",
+   "outcome": "passed",
+   "outcomeReason": "Proposal passed",
    "totalPower": 189329003780953,
-   "voters": [
-    {
-     "address": "terra14gvc6zysjwcxthan290sjhddk365tdkzzn7a53",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 10029178742797
-    },
-    {
-     "address": "terra1hr8zsfpch47qygc96c8e6rzkd2t7mafqx77ulw",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 8925154732422
-    },
-    {
-     "address": "terra1q0q3gw737l3xqzpeewkc3t42y7pddg40tvuktr",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 8260858531429
-    },
-    {
-     "address": "terra15g4l56kwce6r2whmgdeknwdjwx0jttdxrx7jz5",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 7227017420544
-    },
-    {
-     "address": "terra13mypj4s89p56wcq5a3s2tch5kuw7w3945973pw",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 6375613191221
-    },
-    {
-     "address": "terra1gl8pr2xghfetskkd60ev6sy79mnlylmcdf8ppe",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 5587242676725
-    },
-    {
-     "address": "terra1tvemey847va2gc3tl2626hcxzp37knmy3x8a9q",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 4910965159852
-    },
-    {
-     "address": "terra1je9hqw9m8guxwny2qd6j802cqafp5av8vq4pf2",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 3861936374186
-    },
-    {
-     "address": "terra17kd3mufq333r0hmuprn2gsamfkveljg0eqaqed",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 3785932919788
-    },
-    {
-     "address": "terra1gszaqmyt9pmhg38cpax3vprccpjuczzp40m35s",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 3757484601647
-    },
-    {
-     "address": "terra1up6egqwhw5jrta0cfe7etzdvgg9mnvv9z7ew4m",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 3359685819095
-    },
-    {
-     "address": "terra1myw3av4f2rmzzgltthdvw0jxkkvp8tg2kxz0jz",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 2575795822434
-    },
-    {
-     "address": "terra10ldzm9m9jj2ngceey9weneu8x0dz22dq06r9uv",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 2097083617461
-    },
-    {
-     "address": "terra1qfxflh427pzjag3cy5qu0phjsdsdy3y5l405y3",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 1495160861397
-    },
-    {
-     "address": "terra1wn5mgk6efjzry9qvdry8fc8gd6v7lmv7502gt4",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 1022226407338
-    },
-    {
-     "address": "terra1x9jh7pl623jaj8dlt4q53mpmv5mv5nlpzdpxfs",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 291105049937
-    },
-    {
-     "address": "terra1znfk8td7dh5p5fjsngjjt8yz77tjy7rz8lrth3",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 129823600238
-    },
-    {
-     "address": "terra10mjjesx7rv7h0ktwuargvzxvahvc04p7kneux8",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 94284434620
-    },
-    {
-     "address": "terra1zla8ld2ewhenmyf5l0f0guxq00z3653mqumcgr",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 61081623525
-    },
-    {
-     "address": "terra1wam8m8e7wktmpgrzew9udzfhr3adv6yjna9qn7",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 2928744365
-    },
-    {
-     "address": "terra1un9lmstwaj3h84swyuhkjn6vwj2e9wdldfa6fs",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 2600802466
-    },
-    {
-     "address": "terra1hl49rjp4m4kev6r3n99xdhl8ephshlp6q3puxr",
-     "name": "Unknown Member",
-     "vote": "yes",
-     "power": 11997117
-    }
-   ],
+   "voters": [],
    "decodedActions": [],
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.187Z"
+   "fetchedAt": "2026-12-23T00:25:43.281Z"
   },
   "c20": {
    "id": "c20",
@@ -193,9 +211,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23726480,
-    "at_time_iso": "2026-11-13T10:56:18.148Z",
+    "at_time_iso": "2026-11-13T11:50:34.071Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -244,7 +262,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.299Z"
+   "fetchedAt": "2026-12-23T00:25:43.437Z"
   },
   "c19": {
    "id": "c19",
@@ -257,9 +275,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23562329,
-    "at_time_iso": "2026-11-02T12:34:58.600Z",
+    "at_time_iso": "2026-11-02T13:44:09.474Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -472,7 +490,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.407Z"
+   "fetchedAt": "2026-12-23T00:25:43.555Z"
   },
   "c18": {
    "id": "c18",
@@ -485,9 +503,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23193377,
-    "at_time_iso": "2026-10-08T22:54:10.622Z",
+    "at_time_iso": "2026-10-09T00:36:53.023Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -594,7 +612,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.524Z"
+   "fetchedAt": "2026-12-23T00:25:43.674Z"
   },
   "c17": {
    "id": "c17",
@@ -607,9 +625,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23142389,
-    "at_time_iso": "2026-10-05T13:24:39.743Z",
+    "at_time_iso": "2026-10-05T15:12:00.131Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -636,7 +654,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.653Z"
+   "fetchedAt": "2026-12-23T00:25:43.779Z"
   },
   "c16": {
    "id": "c16",
@@ -649,9 +667,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23111813,
-    "at_time_iso": "2026-10-03T12:32:33.878Z",
+    "at_time_iso": "2026-10-03T14:22:40.966Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -703,7 +721,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.766Z"
+   "fetchedAt": "2026-12-23T00:25:43.896Z"
   },
   "c15": {
    "id": "c15",
@@ -716,9 +734,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 23074489,
-    "at_time_iso": "2026-10-01T00:53:21.883Z",
+    "at_time_iso": "2026-10-01T02:46:52.462Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -770,7 +788,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.880Z"
+   "fetchedAt": "2026-12-23T00:25:44.005Z"
   },
   "c14": {
    "id": "c14",
@@ -783,9 +801,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 21409761,
-    "at_time_iso": "2026-06-12T04:13:36.436Z",
+    "at_time_iso": "2026-06-12T08:38:23.112Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -836,7 +854,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:47.997Z"
+   "fetchedAt": "2026-12-23T00:25:44.111Z"
   },
   "c13": {
    "id": "c13",
@@ -849,9 +867,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 17549798,
-    "at_time_iso": "2025-09-28T03:00:54.684Z",
+    "at_time_iso": "2025-09-28T13:16:25.878Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -878,7 +896,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.116Z"
+   "fetchedAt": "2026-12-23T00:25:44.234Z"
   },
   "c12": {
    "id": "c12",
@@ -891,9 +909,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 17330868,
-    "at_time_iso": "2025-09-13T13:06:31.889Z",
+    "at_time_iso": "2025-09-13T23:41:56.689Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -945,7 +963,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.244Z"
+   "fetchedAt": "2026-12-23T00:25:44.341Z"
   },
   "c11": {
    "id": "c11",
@@ -958,9 +976,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 15992605,
-    "at_time_iso": "2025-06-16T10:13:15.947Z",
+    "at_time_iso": "2025-06-16T22:50:16.957Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -987,7 +1005,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.392Z"
+   "fetchedAt": "2026-12-23T00:25:44.450Z"
   },
   "c10": {
    "id": "c10",
@@ -1000,9 +1018,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 15771877,
-    "at_time_iso": "2025-06-01T17:26:27.956Z",
+    "at_time_iso": "2025-06-02T06:23:32.375Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1029,7 +1047,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.519Z"
+   "fetchedAt": "2026-12-23T00:25:44.555Z"
   },
   "c9": {
    "id": "c9",
@@ -1042,9 +1060,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 15290886,
-    "at_time_iso": "2025-04-30T16:41:38.496Z",
+    "at_time_iso": "2025-05-01T06:22:25.278Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1071,7 +1089,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.639Z"
+   "fetchedAt": "2026-12-23T00:25:44.673Z"
   },
   "c8": {
    "id": "c8",
@@ -1084,9 +1102,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 13248548,
-    "at_time_iso": "2024-12-15T16:30:49.329Z",
+    "at_time_iso": "2024-12-16T09:17:10.938Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1138,7 +1156,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.759Z"
+   "fetchedAt": "2026-12-23T00:25:44.783Z"
   },
   "c7": {
    "id": "c7",
@@ -1151,9 +1169,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 12892696,
-    "at_time_iso": "2024-11-21T23:46:15.136Z",
+    "at_time_iso": "2024-11-22T17:04:56.850Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1180,7 +1198,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.870Z"
+   "fetchedAt": "2026-12-23T00:25:44.887Z"
   },
   "c6": {
    "id": "c6",
@@ -1193,9 +1211,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 9600054,
-    "at_time_iso": "2024-04-16T17:17:01.838Z",
+    "at_time_iso": "2024-04-17T15:34:55.036Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1222,7 +1240,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:48.989Z"
+   "fetchedAt": "2026-12-23T00:25:44.997Z"
   },
   "c5": {
    "id": "c5",
@@ -1235,9 +1253,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 8999811,
-    "at_time_iso": "2024-03-07T17:56:29.283Z",
+    "at_time_iso": "2024-03-08T17:08:55.005Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1264,7 +1282,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:49.108Z"
+   "fetchedAt": "2026-12-23T00:25:45.101Z"
   },
   "c4": {
    "id": "c4",
@@ -1277,9 +1295,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 8282395,
-    "at_time_iso": "2024-01-19T23:19:35.625Z",
+    "at_time_iso": "2024-01-20T23:37:12.700Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1306,7 +1324,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:49.229Z"
+   "fetchedAt": "2026-12-23T00:25:45.216Z"
   },
   "c3": {
    "id": "c3",
@@ -1319,9 +1337,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 6314166,
-    "at_time_iso": "2023-09-10T21:35:29.191Z",
+    "at_time_iso": "2023-09-12T00:51:57.050Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1348,7 +1366,7 @@
    "treasuryImpact": null,
    "rawMsgs": [],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:49.338Z"
+   "fetchedAt": "2026-12-23T00:25:45.320Z"
   },
   "c2": {
    "id": "c2",
@@ -1361,9 +1379,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 5450208,
-    "at_time_iso": "2023-07-15T08:45:53.311Z",
+    "at_time_iso": "2023-07-16T13:20:51.469Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1415,7 +1433,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:49.463Z"
+   "fetchedAt": "2026-12-23T00:25:45.439Z"
   },
   "c1": {
    "id": "c1",
@@ -1428,9 +1446,9 @@
    "startHeight": null,
    "expiration": {
     "at_height": 5131149,
-    "at_time_iso": "2023-06-24T02:49:35.885Z",
+    "at_time_iso": "2023-06-25T07:53:33.553Z",
     "estimated": true,
-    "estimate_basis": "height 24316804 + 5.75s/block"
+    "estimate_basis": "height 24320554 + 5.75s/block"
    },
    "live": false,
    "votes": {
@@ -1526,7 +1544,7 @@
     }
    ],
    "governanceKind": "anchor-gov",
-   "fetchedAt": "2026-12-22T18:25:49.581Z"
+   "fetchedAt": "2026-12-23T00:25:45.569Z"
   }
  }
 }
